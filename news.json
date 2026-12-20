@@ -1,6 +1,1616 @@
 {
- "lastRun": "2026-12-20T18:24:24Z",
+ "lastRun": "2026-12-20T22:25:08Z",
  "stories": [
+  {
+   "id": "auto-c4a00533d887",
+   "title": "VIDEO Handbal feminin: Franța a cucerit al doilea său titlu european",
+   "title_ro": "VIDEO Handbal feminin: Franța a cucerit al doilea său titlu european",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "europe",
+   "place": "France",
+   "place_ro": "Franța",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/sport-extern/2026/12/20/video-handbal-feminin-franta-a-cucerit-al-doilea-sau-titlu-european--1624275"
+    },
+    {
+     "name": "G4Media",
+     "url": "https://www.g4media.ro/franta-a-castigat-campionatul-european-de-handbal-feminin-2026-dupa-o-victorie-clara-in-fata-germaniei.html"
+    },
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/sport/franta-a-castigat-campionatul-european-de-handbal-feminin-dupa-28-18-cu-germania-in-finala-pe-ce-loc-a-terminat-romania.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-b74ecd1c5402",
+   "title": "Libia: După o absență de 42 de ani, Franța și-a redeschis consulatul general la Benghazi (GALERIE FOTO)",
+   "title_ro": "Libia: După o absență de 42 de ani, Franța și-a redeschis consulatul general la Benghazi (GALERIE FOTO)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "europe",
+   "place": "France",
+   "place_ro": "Franța",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/politic-extern/2026/12/20/libia-dupa-o-absenta-de-42-de-ani-franta-si-a-redeschis-consulatul-general-la-benghazi-galerie-foto--1624274"
+    }
+   ]
+  },
+  {
+   "id": "auto-91aa5fc94f0e",
+   "title": "Fotbal: Nuno Campos (Dinamo) - Îmi pare rău că am pierdut, e clar că n-am fost buni la fazele fixe",
+   "title_ro": "Fotbal: Nuno Campos (Dinamo) - Îmi pare rău că am pierdut, e clar că n-am fost buni la fazele fixe",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/sport/2026/12/20/fotbal-nuno-campos-dinamo---imi-pare-rau-ca-am-pierdut-e-clar-ca-n-am-fost-buni-la-fazele-fixe--1624273"
+    }
+   ]
+  },
+  {
+   "id": "auto-0ce929edc545",
+   "title": "Fotbal: Daniel Pancu (Rapid) - Noi am fost echipa mai bună astăzi",
+   "title_ro": "Fotbal: Daniel Pancu (Rapid) - Noi am fost echipa mai bună astăzi",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/sport/2026/12/20/fotbal-daniel-pancu-rapid---noi-am-fost-echipa-mai-buna-astazi--1624271"
+    }
+   ]
+  },
+  {
+   "id": "auto-b5ff8a2d90bb",
+   "title": "Fotbal: Cătălin Cîrjan (Dinamo), după înfrângerea cu Rapid - Este o seară grea pentru noi",
+   "title_ro": "Fotbal: Cătălin Cîrjan (Dinamo), după înfrângerea cu Rapid - Este o seară grea pentru noi",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/sport/2026/12/20/fotbal-catalin-cirjan-dinamo-dupa-infrangerea-cu-rapid---este-o-seara-grea-pentru-noi--1624270"
+    }
+   ]
+  },
+  {
+   "id": "auto-f78a08bd972d",
+   "title": "Fotbal: Cătălin Vulturar (Rapid) - Această victorie a fost obținută prin sacrificiu și unitate",
+   "title_ro": "Fotbal: Cătălin Vulturar (Rapid) - Această victorie a fost obținută prin sacrificiu și unitate",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/sport/2026/12/20/fotbal-catalin-vulturar-rapid---aceasta-victorie-a-fost-obtinuta-prin-sacrificiu-si-unitate--1624269"
+    }
+   ]
+  },
+  {
+   "id": "auto-51eb9f6b4331",
+   "title": "Spania: Dreapta critică dur lipsa de transparență a guvernului Sanchez la predarea puterii",
+   "title_ro": "Spania: Dreapta critică dur lipsa de transparență a guvernului Sanchez la predarea puterii",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "europe",
+   "place": "Spain",
+   "place_ro": "Spania",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/politic-extern/2026/12/20/spania-dreapta-critica-dur-lipsa-de-transparenta-a-guvernului-sanchez-la-predarea-puterii--1624268"
+    }
+   ]
+  },
+  {
+   "id": "auto-6a71fe1b0fc1",
+   "title": "Fotbal: Alexandru Dobre (Rapid) - Suntem mândri de victoria cu Dinamo, primul loc e o plăcere",
+   "title_ro": "Fotbal: Alexandru Dobre (Rapid) - Suntem mândri de victoria cu Dinamo, primul loc e o plăcere",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/sport/2026/12/20/fotbal-alexandru-dobre-rapid---suntem-mandri-de-victoria-cu-dinamo-primul-loc-e-o-placere--1624267"
+    }
+   ]
+  },
+  {
+   "id": "auto-acdb7e600341",
+   "title": "VIDEO Fotbal: FC Rapid București, lider în Superligă, după ce a câștigat derby-ul cu Dinamo (2-1)",
+   "title_ro": "VIDEO Fotbal: FC Rapid București, lider în Superligă, după ce a câștigat derby-ul cu Dinamo (2-1)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "bucharest",
+   "place": "Bucharest",
+   "place_ro": "București",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/sport/2026/12/20/video-fotbal-fc-rapid-bucuresti-lider-in-superliga-dupa-ce-a-castigat-derby-ul-cu-dinamo-2-1--1624266"
+    },
+    {
+     "name": "G4Media",
+     "url": "https://www.g4media.ro/rapid-bucuresti-castiga-derby-ul-etapei-cu-dinamo-si-urca-provizoriu-pe-primul-loc.html"
+    },
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/sport/rapid-castiga-derby-ul-cu-dinamo-pe-arena-nationala-si-urca-pe-primul-loc-in-superliga-23863570"
+    }
+   ]
+  },
+  {
+   "id": "auto-ee1ef74b5081",
+   "title": "Neculăescu - întâlnire la Budapesta cu reprezentanți ai minorității române: I-am asigurat că au în mine un susținător, nu doar o prezență de protocol",
+   "title_ro": "Neculăescu - întâlnire la Budapesta cu reprezentanți ai minorității române: I-am asigurat că au în mine un susținător, nu doar o prezență de protocol",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/politic/2026/12/20/neculaescu---intalnire-la-budapesta-cu-reprezentanti-ai-minoritatii-romane-i-am-asigurat-ca-au-in-mi--1624264"
+    }
+   ]
+  },
+  {
+   "id": "auto-48725f516578",
+   "title": "Președintele Zelenski anunță că #Ucraina și-a asigurat finanțare de aproape 13 miliarde de euro",
+   "title_ro": "Președintele Zelenski anunță că #Ucraina și-a asigurat finanțare de aproape 13 miliarde de euro",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "europe",
+   "place": "Ukraine",
+   "place_ro": "Ucraina",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/politic-extern/2026/12/20/presedintele-zelenski-anunta-ca-ucraina-si-a-asigurat-finantare-de-aproape-13-miliarde-de-euro--1624263"
+    },
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/ue/volodimir-zelenski-anunta-noi-fonduri-europene-pentru-ucraina-aproape-10-miliarde-de-euro-pana-la-finalul-anului-4088867"
+    },
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/international/ucraina-asteapta-aproape-10-miliarde-de-euro-din-partea-uniunii-europene-zelenski-a-anuntat-cand-vor-ajunge-banii-la-kiev.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-cdf0f4683df1",
+   "title": "Revoluție '89/Sorin Ionescu: Rolul școlii e de a forma generații care își cunosc trecutul și prețuiesc libertatea",
+   "title_ro": "Revoluție '89/Sorin Ionescu: Rolul școlii e de a forma generații care își cunosc trecutul și prețuiesc libertatea",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/politic/2026/12/20/revolutie-89-sorin-ionescu-rolul-scolii-e-de-a-forma-generatii-care-isi-cunosc-trecutul-si-pretuiesc--1624262"
+    }
+   ]
+  },
+  {
+   "id": "auto-2a1e1c7fc539",
+   "title": "Revoluție '89/ Bolojan: Ne înclinăm în fața celor ce au căzut în fața gloanțelor; datoria noastră e să apărăm libertatea",
+   "title_ro": "Revoluție '89/ Bolojan: Ne înclinăm în fața celor ce au căzut în fața gloanțelor; datoria noastră e să apărăm libertatea",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/politic/2026/12/20/revolutie-89-bolojan-ne-inclinam-in-fata-celor-ce-au-cazut-in-fata-gloantelor-datoria-noastra-e-sa-a--1624259"
+    }
+   ]
+  },
+  {
+   "id": "auto-9602b3dae6ed",
+   "title": "VIDEO Fotbal: Manchester United, învinsă de Arsenal (2-3), a ajuns pe ultimul loc în Premier League",
+   "title_ro": "VIDEO Fotbal: Manchester United, învinsă de Arsenal (2-3), a ajuns pe ultimul loc în Premier League",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "world",
+   "place": "World",
+   "place_ro": "Lume",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/sport-extern/2026/12/20/video-fotbal-manchester-united-invinsa-de-arsenal-2-3-a-ajuns-pe-ultimul-loc-in-premier-league--1624258"
+    },
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/sport/manchester-united-ajunge-de-craciun-pe-ultimul-loc-in-premier-league-pentru-prima-data-dupa-90-de-ani.html"
+    },
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/sport/premier-league-arsenal-isi-consolideaza-pozitia-de-lider-manchester-united-petrece-craciunul-pe-ultimul-loc-iar-brighton-urca-pe-podium-23863550"
+    }
+   ]
+  },
+  {
+   "id": "auto-1cb725fe1e10",
+   "title": "Atac informatic împotriva celui mai mare grup de distribuție din Franța",
+   "title_ro": "Atac informatic împotriva celui mai mare grup de distribuție din Franța",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "europe",
+   "place": "France",
+   "place_ro": "Franța",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/social/2026/12/20/atac-informatic-impotriva-celui-mai-mare-grup-de-distributie-din-franta--1624256"
+    }
+   ]
+  },
+  {
+   "id": "auto-91755c32b135",
+   "title": "Sondaj CURS: AUR, tot pe primul loc, cu 33%. Cum stau celelalte partide și ce cred românii despre reorganizarea administrativ-teritorială",
+   "title_ro": "Sondaj CURS: AUR, tot pe primul loc, cu 33%. Cum stau celelalte partide și ce cred românii despre reorganizarea administrativ-teritorială",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/sondaj-curs-aur-tot-pe-primul-loc-cum-stau-celelalte-partide-1764738.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-5b67cc0dee30",
+   "title": "Coronavirusul MERS reapare în China după 11 ani. Sursa infectării pacienților rămâne un mister. Ce spune OMS",
+   "title_ro": "Coronavirusul MERS reapare în China după 11 ani. Sursa infectării pacienților rămâne un mister. Ce spune OMS",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "world",
+   "region": "world",
+   "place": "China",
+   "place_ro": "China",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/externe/coronavirusul-mers-reapare-in-china-dupa-11-ani-ce-spune-oms-1764730.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-7caf3f44fc7f",
+   "title": "Bolojan denunță promisiunile fără acoperire privind creșterile salariale: „Partidul campion la asta a fost PSD”",
+   "title_ro": "Bolojan denunță promisiunile fără acoperire privind creșterile salariale: „Partidul campion la asta a fost PSD”",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/bolojan-psd-a-tratat-iresponsabil-salarizarea-unitara-1764727.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-089e9e66d43b",
+   "title": "Peiu (AUR) critică angajarea răspunderii Guvernului pe legea bugetului: „Este o chestiune absolut hilară”. Mesaj pentru PNL (VIDEO)",
+   "title_ro": "Peiu (AUR) critică angajarea răspunderii Guvernului pe legea bugetului: „Este o chestiune absolut hilară”. Mesaj pentru PNL (VIDEO)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/peiu-aur-critica-angajarea-raspunderii-guvernului-pe-legea-bugetului-1764725.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-e1743eb00939",
+   "title": "Peiu (AUR), invitație pentru USR-iștii Drulă și Ghinea: „Sunt bineveniți să semneze procedura de suspendare a președintelui Nicușor Dan” (VIDEO)",
+   "title_ro": "Peiu (AUR), invitație pentru USR-iștii Drulă și Ghinea: „Sunt bineveniți să semneze procedura de suspendare a președintelui Nicușor Dan” (VIDEO)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/peiu-invita-usr-sa-semneze-pentru-suspendarea-lui-nicusor-dan-1764723.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-a936f1800376",
+   "title": "Peiu a descoperit „planul secret al Guvernului”. Cum ar intenționa Executivul PSD să-și acopere cheltuielile (VIDEO)",
+   "title_ro": "Peiu a descoperit „planul secret al Guvernului”. Cum ar intenționa Executivul PSD să-și acopere cheltuielile (VIDEO)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/petrisor-peiu-aur-a-descoperit-planul-secret-al-guvernului-psd-1764721.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-8079a3370455",
+   "title": "Traian Băsescu, despre Nicușor Dan și șeful SPP: „Mi-e greu să înțeleg de ce domnul președinte nu îl lasă pe domnul general Pahonțu la pensie” (VIDEO)",
+   "title_ro": "Traian Băsescu, despre Nicușor Dan și șeful SPP: „Mi-e greu să înțeleg de ce domnul președinte nu îl lasă pe domnul general Pahonțu la pensie” (VIDEO)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/traian-basescu-intrebari-despre-nicusor-dan-si-lucian-pahontu-1764717.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-f8961c66e1ef",
+   "title": "Traian Băsescu cere judecarea Dosarului Revoluției, la 37 de ani de la evenimentele din decembrie 1989: „Justiția are acest minus pe care trebuie să îl îndrepte” (VIDEO)",
+   "title_ro": "Traian Băsescu cere judecarea Dosarului Revoluției, la 37 de ani de la evenimentele din decembrie 1989: „Justiția are acest minus pe care trebuie să îl îndrepte” (VIDEO)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/traian-basescu-cere-judecarea-dosarului-revolutiei-video-1764708.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-564d7121e388",
+   "title": "Traian Băsescu: „Bugetarul dă cu pumnul în masă că el vrea să i se mărească salariile”. Avertisment privind situația angajaților din mediul privat (VIDEO)",
+   "title_ro": "Traian Băsescu: „Bugetarul dă cu pumnul în masă că el vrea să i se mărească salariile”. Avertisment privind situația angajaților din mediul privat (VIDEO)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/basescu-bugetarul-da-cu-pumnul-in-masa-ca-el-vrea-sa-i-se-mareasca-salariile-1764705.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-3be306d331ca",
+   "title": "Traian Băsescu, semnal de alarmă înaintea adoptării bugetului pe 2027: „Banii împrumutați sunt undeva în aer, împrăștiați peste tot” (VIDEO)",
+   "title_ro": "Traian Băsescu, semnal de alarmă înaintea adoptării bugetului pe 2027: „Banii împrumutați sunt undeva în aer, împrăștiați peste tot” (VIDEO)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/basescu-banii-imprumutati-sunt-undeva-in-aer-imprastiati-peste-tot-1764702.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-6cceaf6d966f",
+   "title": "Băsescu critică dur politicienii care au amânat legea salarizării: „Își pot permite să facă toate ticăloșiile de a cumpăra bunăvoință, voturi de la aparatul bugetar” (VIDEO)",
+   "title_ro": "Băsescu critică dur politicienii care au amânat legea salarizării: „Își pot permite să facă toate ticăloșiile de a cumpăra bunăvoință, voturi de la aparatul bugetar” (VIDEO)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/basescu-critica-dur-politicienii-care-au-amanat-legea-salarizarii-1764699.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-49343b015c1c",
+   "title": "Băsescu: „Primii care trebuie să ne apere suntem noi înșine. Nu putem să cerem altora, când noi doar ne lamentăm”. Fostul președinte critică lipsa unei relații strânse cu Turcia (VIDEO)",
+   "title_ro": "Băsescu: „Primii care trebuie să ne apere suntem noi înșine. Nu putem să cerem altora, când noi doar ne lamentăm”. Fostul președinte critică lipsa unei relații strânse cu Turcia (VIDEO)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "europe",
+   "place": "Turkey",
+   "place_ro": "Turcia",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/traian-basescu-despre-apararea-romaniei-primii-care-trebuie-sa-ne-apere-suntem-noi-insine-1764695.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-8db1133ee427",
+   "title": "Traian Băsescu cere pregătirea militară a tinerilor între 18 și 35 de ani: „Lașitatea politicienilor români a făcut ca astăzi românii să se teamă” (VIDEO)",
+   "title_ro": "Traian Băsescu cere pregătirea militară a tinerilor între 18 și 35 de ani: „Lașitatea politicienilor români a făcut ca astăzi românii să se teamă” (VIDEO)",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:25:08Z",
+   "sources": [
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/politica/basescu-cere-pregatirea-militara-a-tinerilor-intre-18-si-35-de-ani-1764690.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-69e0a8c28135",
+   "title": "Faţă în faţă: Cele mai valoroase 10 afaceri antreprenoriale româneşti în 2026 şi 2006: Astăzi, în premieră, România a ajuns la 10 unicorni, companii antreprenoriale evaluate la peste 1 mld. euro fiecare. Acum două decenii exista doar unul",
+   "title_ro": "Faţă în faţă: Cele mai valoroase 10 afaceri antreprenoriale româneşti în 2026 şi 2006: Astăzi, în premieră, România a ajuns la 10 unicorni, companii antreprenoriale evaluate la peste 1 mld. euro fiecare. Acum două decenii exista doar unul",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:08:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/banci-si-asigurari/fata-fata-cele-valoroase-10-afaceri-antreprenoriale-romanesti-2026-2006-astazi-premiera-romania-ajuns-10-unicorni-companii-antreprenoriale-evaluate-peste-1-mld-euro-acum-doua-decenii-exista-unul-23311903"
+    }
+   ]
+  },
+  {
+   "id": "auto-1cf050471c7a",
+   "title": "INTERVIU EXCLUSIV. Harta antreprenoriatului. Cu peste un milion de metri pătraţi de spaţii de producţie, Transavia a finalizat o nouă investiţie de 200 mil. euro. Ce se află în spatele acestei decizii? Ioan Popa, Transavia: Am ales integrarea pe verticală pentru a maximiza eficienţa. Nu avem nicio activitate care să nu ne aducă profit",
+   "title_ro": "INTERVIU EXCLUSIV. Harta antreprenoriatului. Cu peste un milion de metri pătraţi de spaţii de producţie, Transavia a finalizat o nouă investiţie de 200 mil. euro. Ce se află în spatele acestei decizii? Ioan Popa, Transavia: Am ales integrarea pe verticală pentru a maximiza eficienţa. Nu avem nicio activitate care să nu ne aducă profit",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:07:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/harta-antreprenoriatului/interviu-exclusiv-harta-antreprenoriatului-peste-milion-metri-patrati-spatii-productie-transavia-finalizat-investitie-200-mil-euro-afla-spatele-acestei-decizii-ioan-popa-transavia-ales-integrarea-23310929"
+    }
+   ]
+  },
+  {
+   "id": "auto-a8687888c287",
+   "title": "Averea netă a populaţiei este mai mult decât triplă după 20 de ani, depăşind 2.200 mld. lei (110% din PIB). Avuţia financiară este de peste patru ori mai mare:1.600 mld. lei. Iar averea nefinanciară, inclusiv imobiliară, s-a triplat şi a depăşit 1.000 mld. lei în 2026",
+   "title_ro": "Averea netă a populaţiei este mai mult decât triplă după 20 de ani, depăşind 2.200 mld. lei (110% din PIB). Avuţia financiară este de peste patru ori mai mare:1.600 mld. lei. Iar averea nefinanciară, inclusiv imobiliară, s-a triplat şi a depăşit 1.000 mld. lei în 2026",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:07:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/banci-si-asigurari/averea-neta-populatiei-mult-tripla-dupa-20-ani-depasind-2-200-mld-lei-110-pib-avutia-financiara-peste-patru-ori-mare-1-600-mld-lei-iar-averea-nefinanciara-inclusiv-imobiliara-s-triplat-depasit-1-000-23311720"
+    }
+   ]
+  },
+  {
+   "id": "auto-426b8133f8a4",
+   "title": "Companiile au angajat mai puţin, salariile au crescut mai lent, tinerii intră mai greu pe piaţa muncii, iar inteligenţa artificială este peste tot",
+   "title_ro": "Companiile au angajat mai puţin, salariile au crescut mai lent, tinerii intră mai greu pe piaţa muncii, iar inteligenţa artificială este peste tot",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "europe",
+   "place": "Russia",
+   "place_ro": "Rusia",
+   "publishedAt": "2026-12-20T22:07:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/profesii/companiile-au-angajat-mai-putin-salariile-au-crescut-mai-lent-tinerii-intra-mai-greu-pe-piata-muncii-iar-inteligenta-artificiala-este-peste-tot-23311881"
+    }
+   ]
+  },
+  {
+   "id": "auto-d874e326ce5b",
+   "title": "Marco Hößl, Kaufland România şi Republica Moldova: Am continuat să ne extindem în 2026, un an în care clienţii au fost mai atenţi la cât cheltuiesc şi la ce pun în coş. Mergem înainte cu expansiunea. Kaufland vrea 250 de magazine în România şi Republica Moldova până în 2030",
+   "title_ro": "Marco Hößl, Kaufland România şi Republica Moldova: Am continuat să ne extindem în 2026, un an în care clienţii au fost mai atenţi la cât cheltuiesc şi la ce pun în coş. Mergem înainte cu expansiunea. Kaufland vrea 250 de magazine în România şi Republica Moldova până în 2030",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "europe",
+   "place": "Moldova",
+   "place_ro": "Republica Moldova",
+   "publishedAt": "2026-12-20T22:07:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/companii/retail-agrobusiness/marco-h-l-kaufland-romania-republica-moldova-continuat-ne-extindem-2026-an-clientii-au-atenti-cat-cheltuiesc-pun-cos-mergem-inainte-expansiunea-kaufland-vrea-250-magazine-romania-republica-moldova-23311894"
+    }
+   ]
+  },
+  {
+   "id": "auto-22bc5b1f1cd9",
+   "title": "Bursă. Finanţe personale. Cum sunt evaluate fostele SIF-uri faţă de ce au în portofolii",
+   "title_ro": "Bursă. Finanţe personale. Cum sunt evaluate fostele SIF-uri faţă de ce au în portofolii",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:07:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/burse-fonduri-mutuale/bursa-finante-personale-cum-sunt-evaluate-fostele-sif-uri-fata-de-ce-au-in-portofolii-23311897"
+    }
+   ]
+  },
+  {
+   "id": "auto-68175b704716",
+   "title": "Luca, liderul pieţei de covrigării din România, a deschis 38 de simigerii noi în România şi patru în Polonia în 2026",
+   "title_ro": "Luca, liderul pieţei de covrigării din România, a deschis 38 de simigerii noi în România şi patru în Polonia în 2026",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "europe",
+   "place": "Poland",
+   "place_ro": "Polonia",
+   "publishedAt": "2026-12-20T22:07:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/companii/retail-agrobusiness/luca-liderul-pietei-de-covrigarii-din-romania-a-deschis-38-de-simigerii-noi-in-romania-si-patru-in-polonia-in-2026-23311899"
+    }
+   ]
+  },
+  {
+   "id": "auto-e452f4cd581c",
+   "title": "Afaceri de la Zero. Ovidiu Vădan a pornit fabrica de uşi şi ferestre OviBest cu banii obţinuţi din vânzarea unui apartament primit de la părinţi. „Am început cu doi-trei oameni, iar acum suntem aproape 80“",
+   "title_ro": "Afaceri de la Zero. Ovidiu Vădan a pornit fabrica de uşi şi ferestre OviBest cu banii obţinuţi din vânzarea unui apartament primit de la părinţi. „Am început cu doi-trei oameni, iar acum suntem aproape 80“",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:06:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/afaceri-de-la-zero/afaceri-zero-ovidiu-vadan-pornit-fabrica-usi-ferestre-ovibest-banii-obtinuti-vanzarea-unui-apartament-primit-parinti-inceput-doi-trei-oameni-iar-acum-aproape-80-23311114"
+    }
+   ]
+  },
+  {
+   "id": "auto-72197b1646c1",
+   "title": "ZF Deschiderea de astăzi la Bursă. Ce ar putea susţine Bursa de la Bucureşti în 2027? Alin Brendea, analist: Relaxarea monetară, reducerea deficitului bugetar şi revenirea consumului, printre principalii factori",
+   "title_ro": "ZF Deschiderea de astăzi la Bursă. Ce ar putea susţine Bursa de la Bucureşti în 2027? Alin Brendea, analist: Relaxarea monetară, reducerea deficitului bugetar şi revenirea consumului, printre principalii factori",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "bucharest",
+   "place": "Bucharest",
+   "place_ro": "București",
+   "publishedAt": "2026-12-20T22:05:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/zf-deschiderea-de-astazi/zf-deschiderea-astazi-bursa-ar-putea-sustine-bursa-bucuresti-2027-alin-brendea-analist-relaxarea-monetara-reducerea-deficitului-bugetar-revenirea-consumului-printre-principalii-factori-23308662"
+    }
+   ]
+  },
+  {
+   "id": "auto-c872bb980116",
+   "title": "Europa: seceta extremă face companiile vulnerabile la stresul hidric",
+   "title_ro": "Europa: seceta extremă face companiile vulnerabile la stresul hidric",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "europe",
+   "place": "Europe",
+   "place_ro": "Europa",
+   "publishedAt": "2026-12-20T22:05:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/business-international/europa-seceta-extrema-face-companiile-vulnerabile-la-stresul-hidric-23311760"
+    }
+   ]
+  },
+  {
+   "id": "auto-63058b4b8c66",
+   "title": "Povestea iconarului care a schimbat destine. Alexandru-Mihai Ghigiu: „Sărbătorile de iarnă sunt și despre ceea ce lăsăm în urmă”",
+   "title_ro": "Povestea iconarului care a schimbat destine. Alexandru-Mihai Ghigiu: „Sărbătorile de iarnă sunt și despre ceea ce lăsăm în urmă”",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:04:50Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/social/povestea-iconarului-care-a-schimbat-destine-alexandru-mihai-ghigiu-sarbatorile-de-iarna-sunt-si-despre-ceea-ce-lasam-in-urma-23863590"
+    }
+   ]
+  },
+  {
+   "id": "auto-77da69ce496d",
+   "title": "Bursă. Proiectul AUR care ar scuti salariaţii de CASS pe câştigurile de la bursă, dividende şi dobânzi până la 120.000 lei a primit avize negative de la Consiliul legislativ şi CES",
+   "title_ro": "Bursă. Proiectul AUR care ar scuti salariaţii de CASS pe câştigurile de la bursă, dividende şi dobânzi până la 120.000 lei a primit avize negative de la Consiliul legislativ şi CES",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:04:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/burse-fonduri-mutuale/bursa-proiectul-aur-care-ar-scuti-salariatii-de-cass-pe-castigurile-de-la-bursa-dividende-si-dobanzi-pana-la-120-000-lei-a-primit-avize-negative-de-la-consiliul-legislativ-si-ces-23311684"
+    }
+   ]
+  },
+  {
+   "id": "auto-3e39147f857c",
+   "title": "Bursă. Hidroelectrica a finalizat recepţia bateriilor de la Crucea Nord şi urmează să se certifice pentru servicii de echilibrare",
+   "title_ro": "Bursă. Hidroelectrica a finalizat recepţia bateriilor de la Crucea Nord şi urmează să se certifice pentru servicii de echilibrare",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "energy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:04:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/burse-fonduri-mutuale/bursa-hidroelectrica-a-finalizat-receptia-bateriilor-de-la-crucea-nord-si-urmeaza-sa-se-certifice-pentru-servicii-de-echilibrare-23311685"
+    }
+   ]
+  },
+  {
+   "id": "auto-21890f93a90d",
+   "title": "Amenzi de aproape 43.000 de lei la derby-ul Dinamo – Rapid. Două sesizări penale și interdicții pe stadioane",
+   "title_ro": "Amenzi de aproape 43.000 de lei la derby-ul Dinamo – Rapid. Două sesizări penale și interdicții pe stadioane",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:00:20Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/sport/amenzi-de-aproape-43-000-de-lei-la-derby-ul-dinamo-rapid-doua-sesizari-penale-si-interdictii-pe-stadioane-23863595"
+    }
+   ]
+  },
+  {
+   "id": "auto-1b1bc7202e51",
+   "title": "Ministrul Energiei: Nu există niciun indiciu, nicio îngrijorare, nicio cauză care poate să genereze în România blackout / Nu avem în acest moment de ce să ne temem de o astfel de situaţie",
+   "title_ro": "Ministrul Energiei: Nu există niciun indiciu, nicio îngrijorare, nicio cauză care poate să genereze în România blackout / Nu avem în acest moment de ce să ne temem de o astfel de situaţie",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:00:17Z",
+   "sources": [
+    {
+     "name": "News.ro",
+     "url": "https://www.news.ro/social/ministrul-energiei-nu-exista-niciun-indiciu-nicio-ingrijorare-nicio-cauza-care-poate-sa-genereze-in-romania-blackout-nu-avem-in-acest-moment-de-ce-sa-ne-temem-de-o-astfel-de-situatie-1922400021172026120023073606"
+    }
+   ]
+  },
+  {
+   "id": "auto-705ddb01c061",
+   "title": "Polonezii întorc spatele berii: fabricile de bere se închid, mii de oameni îşi pierd locurile de muncă",
+   "title_ro": "Polonezii întorc spatele berii: fabricile de bere se închid, mii de oameni îşi pierd locurile de muncă",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:00:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/business-international/polonezii-intorc-spatele-berii-fabricile-de-bere-se-inchid-mii-de-oameni-isi-pierd-locurile-de-munca-23311761"
+    }
+   ]
+  },
+  {
+   "id": "auto-f7daf9288c4f",
+   "title": "Mai rău decât în pandemie: 40% dintre angajatorii din Bulgaria plănuiesc disponibilizări la început de 2027",
+   "title_ro": "Mai rău decât în pandemie: 40% dintre angajatorii din Bulgaria plănuiesc disponibilizări la început de 2027",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "europe",
+   "place": "Bulgaria",
+   "place_ro": "Bulgaria",
+   "publishedAt": "2026-12-20T22:00:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/business-international/mai-rau-decat-in-pandemie-40-dintre-angajatorii-din-bulgaria-planuiesc-disponibilizari-la-inceput-de-2027-23311762"
+    }
+   ]
+  },
+  {
+   "id": "auto-3fd3be8ba70c",
+   "title": "Campanie „Sărbători pentru toţi” cu preţuri reduse la aproape 8.000 de produse, lansată în Grecia",
+   "title_ro": "Campanie „Sărbători pentru toţi” cu preţuri reduse la aproape 8.000 de produse, lansată în Grecia",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "europe",
+   "place": "Greece",
+   "place_ro": "Grecia",
+   "publishedAt": "2026-12-20T22:00:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/business-international/campanie-sarbatori-pentru-toti-cu-preturi-reduse-la-aproape-8-000-de-produse-lansata-in-grecia-23311763"
+    }
+   ]
+  },
+  {
+   "id": "auto-297b1402abb0",
+   "title": "În Polonia, războiul preţurilor face victime: 530 de magazine s-au închis în primul semestru al anului",
+   "title_ro": "În Polonia, războiul preţurilor face victime: 530 de magazine s-au închis în primul semestru al anului",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "europe",
+   "place": "Poland",
+   "place_ro": "Polonia",
+   "publishedAt": "2026-12-20T22:00:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/business-international/in-polonia-razboiul-preturilor-face-victime-530-de-magazine-s-au-inchis-in-primul-semestru-al-anului-23311764"
+    }
+   ]
+  },
+  {
+   "id": "auto-ae197f38ae76",
+   "title": "Când va fi lansat într-un final transportul de pasageri pe linia feroviară Budapesta-Belgrad, construită cu ajutorul chinezilor?",
+   "title_ro": "Când va fi lansat într-un final transportul de pasageri pe linia feroviară Budapesta-Belgrad, construită cu ajutorul chinezilor?",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:00:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/business-international/cand-va-fi-lansat-intr-un-final-transportul-de-pasageri-pe-linia-feroviara-budapesta-belgrad-construita-cu-ajutorul-chinezilor-23311765"
+    }
+   ]
+  },
+  {
+   "id": "auto-ed3661ccd539",
+   "title": "Top 5 cele mai citite ştiri din ZF în 18.12.2026",
+   "title_ro": "Top 5 cele mai citite ştiri din ZF în 18.12.2026",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T22:00:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/business-hi-tech/top-5-cele-mai-citite-stiri-din-zf-in-18-12-2026-23311846"
+    }
+   ]
+  },
+  {
+   "id": "auto-8342cc84d210",
+   "title": "Ministrul israelian al apărării acordă Hamasului trei luni pentru a se dezarma, în caz contrar urmând să acţioneze cu toate mijloacele de care dispune",
+   "title_ro": "Ministrul israelian al apărării acordă Hamasului trei luni pentru a se dezarma, în caz contrar urmând să acţioneze cu toate mijloacele de care dispune",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "world",
+   "place": "Israel",
+   "place_ro": "Israel",
+   "publishedAt": "2026-12-20T21:59:13Z",
+   "sources": [
+    {
+     "name": "News.ro",
+     "url": "https://www.news.ro/externe/ministrul-israelian-al-apararii-acorda-hamasului-trei-luni-pentru-a-se-dezarma-in-caz-contrar-urmand-sa-actioneze-cu-toate-mijloacele-de-care-dispune-1922405920132026122323073603"
+    }
+   ]
+  },
+  {
+   "id": "auto-5dfbf9da30f7",
+   "title": "Ministrul Energiei: La acelaşi consum ca iarna trecută, românii nu ar trebui să plătească o factură mai mare la gaze pentru că preţul este reglementat",
+   "title_ro": "Ministrul Energiei: La acelaşi consum ca iarna trecută, românii nu ar trebui să plătească o factură mai mare la gaze pentru că preţul este reglementat",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T21:53:54Z",
+   "sources": [
+    {
+     "name": "News.ro",
+     "url": "https://www.news.ro/social/ministrul-energiei-la-acelasi-consum-ca-iarna-trecuta-romanii-nu-ar-trebui-sa-plateasca-o-factura-mai-mare-la-gaze-pentru-ca-pretul-este-reglementat-1922405320542026122323073565"
+    }
+   ]
+  },
+  {
+   "id": "auto-34e61aa0370f",
+   "title": "Muzică 100% 20.12.2026",
+   "title_ro": "Muzică 100% 20.12.2026",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T21:50:12Z",
+   "sources": [
+    {
+     "name": "Radio Romania International",
+     "url": "https://www.rri.ro/emisiuni-on-demand/muzica-100-20-12-2026-id1096580.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-548a210ed776",
+   "title": "Serie A: Egal între Atalanta şi Napoli, scor 2-2",
+   "title_ro": "Serie A: Egal între Atalanta şi Napoli, scor 2-2",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T21:43:53Z",
+   "sources": [
+    {
+     "name": "News.ro",
+     "url": "https://www.news.ro/sport/serie-a-egal-intre-atalanta-si-napoli-scor-2-2-1922404320532026122323073544"
+    }
+   ]
+  },
+  {
+   "id": "auto-eb3217f2acfe",
+   "title": "Meciul Dinamo – Rapid: Nuno Campos - Nu totul este negru acum, au fost multe lucruri pozitive",
+   "title_ro": "Meciul Dinamo – Rapid: Nuno Campos - Nu totul este negru acum, au fost multe lucruri pozitive",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T21:42:33Z",
+   "sources": [
+    {
+     "name": "News.ro",
+     "url": "https://www.news.ro/sport/meciul-dinamo-rapid-nuno-campos-nu-totul-este-negru-acum-au-fost-multe-lucruri-pozitive-1922404220332026122323073563"
+    }
+   ]
+  },
+  {
+   "id": "auto-dcaab52df893",
+   "title": "Cât cheltuiește Rusia ca să-ți influențeze opinia. Datele unui raport asupra mașinăriei de propagandă și dezinformare. Ce spunea Pacepa",
+   "title_ro": "Cât cheltuiește Rusia ca să-ți influențeze opinia. Datele unui raport asupra mașinăriei de propagandă și dezinformare. Ce spunea Pacepa",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "world",
+   "region": "europe",
+   "place": "Russia",
+   "place_ro": "Rusia",
+   "publishedAt": "2026-12-20T21:34:57Z",
+   "sources": [
+    {
+     "name": "HotNews",
+     "url": "https://hotnews.ro/cat-cheltuieste-rusia-ca-sa-ti-influenteze-opinia-datele-unui-raport-asupra-masinariei-de-propaganda-si-dezinformare-ce-spunea-pacepa-2438225"
+    }
+   ]
+  },
+  {
+   "id": "auto-3588fbe65d9b",
+   "title": "Cristian Buşoi consideră pe deplin justificată creşterea tarifului pentru distribuţia energiei electrice",
+   "title_ro": "Cristian Buşoi consideră pe deplin justificată creşterea tarifului pentru distribuţia energiei electrice",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "energy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T21:33:44Z",
+   "sources": [
+    {
+     "name": "News.ro",
+     "url": "https://www.news.ro/economic/cristian-busoi-considera-pe-deplin-justificata-cresterea-tarifului-pentru-distributia-energiei-electrice-1922403320442026122323073524"
+    }
+   ]
+  },
+  {
+   "id": "auto-8267f8f5bfeb",
+   "title": "Cum a ajuns Donald Trump să controleze o parte din petrolul Venezuelei. Parteneriatul încheiat cu un miliardar acuzat de corupție",
+   "title_ro": "Cum a ajuns Donald Trump să controleze o parte din petrolul Venezuelei. Parteneriatul încheiat cu un miliardar acuzat de corupție",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "energy",
+   "region": "world",
+   "place": "US",
+   "place_ro": "SUA",
+   "publishedAt": "2026-12-20T21:27:54Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/sua/cum-a-ajuns-donald-trump-sa-controleze-o-parte-din-petrolul-venezuelei-parteneriatul-incheiat-cu-un-miliardar-acuzat-de-coruptie-4088895"
+    }
+   ]
+  },
+  {
+   "id": "auto-4380623de9c3",
+   "title": "Ținuta lui Theo Rose la finala Vocea României 2026 a scandalizat publicul. Apariția controversată a artistei a generat un val de critici: „Groaznic! Ceva rău, rău de tot”",
+   "title_ro": "Ținuta lui Theo Rose la finala Vocea României 2026 a scandalizat publicul. Apariția controversată a artistei a generat un val de critici: „Groaznic! Ceva rău, rău de tot”",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "culture",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T21:26:24Z",
+   "sources": [
+    {
+     "name": "Gândul",
+     "url": "https://www.gandul.ro/video/tinuta-lui-theo-rose-la-finala-vocea-romaniei-2026-a-scandalizat-publicul-aparitia-controversata-a-artistei-a-generat-un-val-de-critici-groaznic-ceva-rau-rau-de-tot-21095776"
+    }
+   ]
+  },
+  {
+   "id": "auto-7220b8874063",
+   "title": "Elevii și profesorii unui liceu din Constanța au sărbătorit Ignatul chiar în curtea școlii. Au tăiat porcul, au pregătit cârnați și tochitură și s-au fotografiat cu animalul sacrificat",
+   "title_ro": "Elevii și profesorii unui liceu din Constanța au sărbătorit Ignatul chiar în curtea școlii. Au tăiat porcul, au pregătit cârnați și tochitură și s-au fotografiat cu animalul sacrificat",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T21:17:36Z",
+   "sources": [
+    {
+     "name": "Gândul",
+     "url": "https://www.gandul.ro/actualitate/elevii-si-profesorii-unui-liceu-din-constanta-au-sarbatorit-ignatul-chiar-in-curtea-scolii-21095777"
+    }
+   ]
+  },
+  {
+   "id": "auto-c52dbffb4845",
+   "title": "Alexandru Rogobete propune un parteneriat public-privat pentru scăderea facturii de energie a spitalelor / Cum va funcţiona acest sistem",
+   "title_ro": "Alexandru Rogobete propune un parteneriat public-privat pentru scăderea facturii de energie a spitalelor / Cum va funcţiona acest sistem",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "energy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T21:00:00Z",
+   "sources": [
+    {
+     "name": "News.ro",
+     "url": "https://www.news.ro/social/alexandru-rogobete-propune-un-parteneriat-public-privat-pentru-scaderea-facturii-de-energie-a-spitalelor-cum-va-functiona-acest-sistem-1922400020002026122323073444"
+    }
+   ]
+  },
+  {
+   "id": "auto-4f9e7a179408",
+   "title": "OMS: Trei cazuri de coronavirus MERS, dintre care unul soldat cu decesul pacientului, au fost depistate în China",
+   "title_ro": "OMS: Trei cazuri de coronavirus MERS, dintre care unul soldat cu decesul pacientului, au fost depistate în China",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "world",
+   "place": "China",
+   "place_ro": "China",
+   "publishedAt": "2026-12-20T20:54:24Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/oms-trei-cazuri-de-coronavirus-mers-dintre-care-unul-soldat-cu-decesul-pacientului-au-fost-depistate-in-china-4088889"
+    }
+   ]
+  },
+  {
+   "id": "auto-d2ed5bd80cdb",
+   "title": "Călin Georgescu salută ascensiunea dreptei în Europa și elogiază mișcarea MAGA: „Sunt convins că spiritul lui Dumnezeu va rezolva această situație”",
+   "title_ro": "Călin Georgescu salută ascensiunea dreptei în Europa și elogiază mișcarea MAGA: „Sunt convins că spiritul lui Dumnezeu va rezolva această situație”",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "europe",
+   "place": "Europe",
+   "place_ro": "Europa",
+   "publishedAt": "2026-12-20T20:49:16Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/politic/calin-georgescu-saluta-ascensiunea-dreptei-in-europa-si-elogiaza-miscarea-maga-sunt-convins-ca-spiritul-lui-dumnezeu-va-rezolva-aceasta-situatie-23863584"
+    }
+   ]
+  },
+  {
+   "id": "auto-1ff4141c5232",
+   "title": "Ministrul Sănătăţii: Din ianuarie, România va avea primele programe naţionale de screening pentru cancerul mamar, cancerul de col uterin, cancerul de colon. Cu gratuitate / Cum vor funcţiona aceste programe",
+   "title_ro": "Ministrul Sănătăţii: Din ianuarie, România va avea primele programe naţionale de screening pentru cancerul mamar, cancerul de col uterin, cancerul de colon. Cu gratuitate / Cum vor funcţiona aceste programe",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T20:44:53Z",
+   "sources": [
+    {
+     "name": "News.ro",
+     "url": "https://www.news.ro/social/ministrul-sanatatii-ianuarie-romania-avea-primele-programe-nationale-screening-cancerul-mamar-cancerul-col-uterin-cancerul-colon-gratuitate-vor-functiona-aceste-programe-1922404420532026122223073407"
+    }
+   ]
+  },
+  {
+   "id": "auto-c72a19926186",
+   "title": "Călin Georgescu, interviu din arestul la domiciliu: Am câștigat împreună cu poporul român. Avertisment privind democrația din România",
+   "title_ro": "Călin Georgescu, interviu din arestul la domiciliu: Am câștigat împreună cu poporul român. Avertisment privind democrația din România",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T20:38:41Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/politic/calin-georgescu-interviu-din-arestul-la-domiciliu-am-castigat-impreuna-cu-poporul-roman-avertisment-privind-democratia-din-romania-23863581"
+    }
+   ]
+  },
+  {
+   "id": "auto-c9ddc81ee157",
+   "title": "Ce a răspuns Ilie Bolojan, întrebat dacă guvernul actual este al preşedintelui, al PSD-ului sau al lui Luca Niculescu",
+   "title_ro": "Ce a răspuns Ilie Bolojan, întrebat dacă guvernul actual este al preşedintelui, al PSD-ului sau al lui Luca Niculescu",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T20:34:00Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/politica/ce-a-raspuns-ilie-bolojan-intrebat-daca-guvernul-actual-este-al-presedintelui-al-psd-ului-sau-al-lui-luca-niculescu-4088871"
+    }
+   ]
+  },
+  {
+   "id": "auto-aa55c60d8472",
+   "title": "O carte şi un om care pot arăta noile limite ale libertăţii în democraţiile liberale. Financial Times a inclus cartea How to Blow Up a Pipeline pe lista celor mai bune cărţi ale anului, iar Malm a fost invitat la emisiunea radio a revistei The New Yorker.",
+   "title_ro": "O carte şi un om care pot arăta noile limite ale libertăţii în democraţiile liberale. Financial Times a inclus cartea How to Blow Up a Pipeline pe lista celor mai bune cărţi ale anului, iar Malm a fost invitat la emisiunea radio a revistei The New Yorker.",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T20:23:00Z",
+   "sources": [
+    {
+     "name": "Ziarul Financiar",
+     "url": "https://www.zf.ro/business-international/carte-om-pot-arata-noile-limite-libertatii-democratiile-liberale-financial-times-inclus-cartea-how-to-blow-up-pipeline-lista-celor-bune-carti-anului-iar-malm-invitat-emisiunea-radio-revistei-the-new-23311759"
+    }
+   ]
+  },
+  {
+   "id": "auto-e525eaf53649",
+   "title": "Baterii de stocare a energiei în spitale, centre paliative și programe gratuite de screening. Alexandru Rogobete prezintă prioritățile pentru 2027",
+   "title_ro": "Baterii de stocare a energiei în spitale, centre paliative și programe gratuite de screening. Alexandru Rogobete prezintă prioritățile pentru 2027",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T20:20:49Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/politic/baterii-de-stocare-a-energiei-in-spitale-centre-paliative-si-programe-gratuite-de-screening-alexandru-rogobete-prezinta-prioritatile-pentru-2027-23863576"
+    }
+   ]
+  },
+  {
+   "id": "auto-60d32339740c",
+   "title": "Alexandru Rogobete exclude demisia din Guvernul Niculescu. Ce spune ministrul Sănătății despre relația cu premierul",
+   "title_ro": "Alexandru Rogobete exclude demisia din Guvernul Niculescu. Ce spune ministrul Sănătății despre relația cu premierul",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T20:10:30Z",
+   "sources": [
+    {
+     "name": "Gândul",
+     "url": "https://www.gandul.ro/politica/alexandru-rogobete-explica-de-ce-nu-va-demisiona-de-la-conducerea-ministerului-sanatatii-21095767"
+    }
+   ]
+  },
+  {
+   "id": "auto-dccf5bbaf9af",
+   "title": "Senatul SUA aprobă prelungirea cu șase luni a programului care permite serviciilor de informații să supravegheze electronic fără mandate judiciare individuale",
+   "title_ro": "Senatul SUA aprobă prelungirea cu șase luni a programului care permite serviciilor de informații să supravegheze electronic fără mandate judiciare individuale",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "world",
+   "place": "US",
+   "place_ro": "SUA",
+   "publishedAt": "2026-12-20T20:08:56Z",
+   "sources": [
+    {
+     "name": "G4Media",
+     "url": "https://www.g4media.ro/senatul-sua-aproba-prelungirea-cu-sase-luni-a-programului-care-permite-serviciilor-de-informatii-sa-supravegheze-electronic-fara-mandate-judiciare-individuale.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-70ccfc305076",
+   "title": "Bolojan: Dacă guvernul păstrează echilibrele, PNL nu va susține o moțiune de cenzură. Asta nu pentru că girăm acest executiv",
+   "title_ro": "Bolojan: Dacă guvernul păstrează echilibrele, PNL nu va susține o moțiune de cenzură. Asta nu pentru că girăm acest executiv",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T20:02:40Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/politica/bolojan-daca-guvernul-pastreaza-echilibrele-pnl-nu-va-sustine-o-motiune-de-cenzura-asta-nu-pentru-ca-giram-acest-executiv-4088835"
+    },
+    {
+     "name": "G4Media",
+     "url": "https://www.g4media.ro/ilie-bolojan-pnl-nu-va-sustine-o-motiune-de-cenzura-daca-bugetul-pastreaza-echilibrele-chiar-daca-nu-rezolva-reducerea-de-cheltuieli.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-9f9ad2bb4e81",
+   "title": "Interdicție în Senatul SUA, după mai multe scandaluri: fără relații sexuale între senatori și angajați",
+   "title_ro": "Interdicție în Senatul SUA, după mai multe scandaluri: fără relații sexuale între senatori și angajați",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "world",
+   "place": "US",
+   "place_ro": "SUA",
+   "publishedAt": "2026-12-20T20:02:37Z",
+   "sources": [
+    {
+     "name": "HotNews",
+     "url": "https://hotnews.ro/interdictie-in-senatul-sua-dupa-mai-multe-scandaluri-fara-relatii-sexuale-intre-senatori-si-angajati-2438183"
+    }
+   ]
+  },
+  {
+   "id": "auto-3257c484b40e",
+   "title": "Volodimir Zelenski îl invită pe Trump să facă prima sa vizită la Kiev, după ce Putin „a acceptat un armistițiu de sărbători”",
+   "title_ro": "Volodimir Zelenski îl invită pe Trump să facă prima sa vizită la Kiev, după ce Putin „a acceptat un armistițiu de sărbători”",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "world",
+   "region": "europe",
+   "place": "Russia",
+   "place_ro": "Rusia",
+   "publishedAt": "2026-12-20T19:56:13Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/volodimir-zelenski-il-invita-pe-trump-sa-faca-prima-sa-vizita-la-kiev-dupa-ce-putin-a-acceptat-un-armistitiu-de-sarbatori-4088855"
+    }
+   ]
+  },
+  {
+   "id": "auto-40a23610e345",
+   "title": "Ilie Bolojan, despre bugetul de anul viitor: Trebuie să reduci masiv cheltuielile",
+   "title_ro": "Ilie Bolojan, despre bugetul de anul viitor: Trebuie să reduci masiv cheltuielile",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T19:46:39Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/politic/ilie-bolojan-despre-bugetul-de-anul-viitor-trebuie-sa-reduci-masiv-cheltuielile-23863563"
+    }
+   ]
+  },
+  {
+   "id": "auto-ea0c5b7a75bf",
+   "title": "Securitate națională versus dreptul la viață privată. Senatul SUA aprobă prelungirea programului de supraveghere electronică",
+   "title_ro": "Securitate națională versus dreptul la viață privată. Senatul SUA aprobă prelungirea programului de supraveghere electronică",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "world",
+   "place": "US",
+   "place_ro": "SUA",
+   "publishedAt": "2026-12-20T19:33:34Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/externe/securitate-nationala-versus-dreptul-la-viata-privata-senatul-sua-aproba-prelungirea-programului-de-supraveghere-electronica-23863556"
+    }
+   ]
+  },
+  {
+   "id": "auto-7aaa2c99b537",
+   "title": "Ilie Bolojan, despre moțiunea de cenzură anunțată de AUR: În ce condiții ar putea PNL să o susțină",
+   "title_ro": "Ilie Bolojan, despre moțiunea de cenzură anunțată de AUR: În ce condiții ar putea PNL să o susțină",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T19:32:35Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/politic/ilie-bolojan-despre-motiunea-de-cenzura-anuntata-de-aur-in-ce-conditii-ar-putea-pnl-sa-o-sustina-23863557"
+    },
+    {
+     "name": "Gândul",
+     "url": "https://www.gandul.ro/politica/ilie-bolojan-spune-in-ce-conditii-pnl-ar-vota-alaturi-de-aur-motiunea-de-cenzura-impotriva-guvernului-21095766"
+    }
+   ]
+  },
+  {
+   "id": "auto-b3196b4eb91a",
+   "title": "Ilie Bolojan: PSD a creat așteptări care nu pot fi susținute de buget. „A tratat iresponsabil salarizarea unitară”",
+   "title_ro": "Ilie Bolojan: PSD a creat așteptări care nu pot fi susținute de buget. „A tratat iresponsabil salarizarea unitară”",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T19:32:34Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/politica/ilie-bolojan-acuza-psd-de-iresponsabilitate-in-privinta-salarizarii-a-creat-asteptari-care-nu-pot-fi-sustinute-de-buget-4088791"
+    }
+   ]
+  },
+  {
+   "id": "auto-2f3b641d8682",
+   "title": "Atac cibernetic la cel mai mare retailer din Franța. Ce date au fost compromise",
+   "title_ro": "Atac cibernetic la cel mai mare retailer din Franța. Ce date au fost compromise",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "europe",
+   "place": "France",
+   "place_ro": "Franța",
+   "publishedAt": "2026-12-20T19:27:16Z",
+   "sources": [
+    {
+     "name": "HotNews",
+     "url": "https://hotnews.ro/atac-cibernetic-la-cel-mai-mare-retailer-din-franta-ce-date-au-fost-compromise-2438157"
+    }
+   ]
+  },
+  {
+   "id": "auto-5500becbeb33",
+   "title": "Alina Mungiu-Pippidi susține că Europa se îndreaptă spre un război, iar liderii europeni „somnambuli” nu au idee cum să-l prevină: „România este în tabăra războiului”",
+   "title_ro": "Alina Mungiu-Pippidi susține că Europa se îndreaptă spre un război, iar liderii europeni „somnambuli” nu au idee cum să-l prevină: „România este în tabăra războiului”",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "europe",
+   "place": "Europe",
+   "place_ro": "Europa",
+   "publishedAt": "2026-12-20T19:08:17Z",
+   "sources": [
+    {
+     "name": "Gândul",
+     "url": "https://www.gandul.ro/politica/alina-mungiu-pippidi-europa-razboi-romania-21095745"
+    }
+   ]
+  },
+  {
+   "id": "auto-5e266bdf02e7",
+   "title": "Noi pete albe au apărut pe frescele Capelei Sixtine, la câteva luni după restaurarea capodoperei lui Michelangelo",
+   "title_ro": "Noi pete albe au apărut pe frescele Capelei Sixtine, la câteva luni după restaurarea capodoperei lui Michelangelo",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "world",
+   "region": "world",
+   "place": "World",
+   "place_ro": "Lume",
+   "publishedAt": "2026-12-20T19:04:12Z",
+   "sources": [
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/international/noi-pete-albe-au-aparut-pe-frescele-capelei-sixtine-la-cateva-luni-dupa-restaurarea-capodoperei-lui-michelangelo.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-7b9c8299ed30",
+   "title": "Flori la gura de canal din Popești-Leordeni unde, pe 20 decembrie 1989, regimul Ceaușescu arunca cenușa a 40 de eroi",
+   "title_ro": "Flori la gura de canal din Popești-Leordeni unde, pe 20 decembrie 1989, regimul Ceaușescu arunca cenușa a 40 de eroi",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T18:57:11Z",
+   "sources": [
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/actualitate/flori-la-gura-de-canal-din-popesti-leordeni-unde-pe-20-decembrie-1989-regimul-ceausescu-arunca-cenusa-a-40-de-eroi.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-090cbced02bd",
+   "title": "Franța, demonstrație de forță în finala EURO 2026 la handbal feminin. Laura Glauser, prestație impresionantă în poartă",
+   "title_ro": "Franța, demonstrație de forță în finala EURO 2026 la handbal feminin. Laura Glauser, prestație impresionantă în poartă",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "europe",
+   "place": "France",
+   "place_ro": "Franța",
+   "publishedAt": "2026-12-20T18:52:36Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/sport/franta-demonstratie-de-forta-in-finala-euro-2026-la-handbal-feminin-laura-glauser-prestatie-impresionanta-in-poarta-23863553"
+    }
+   ]
+  },
+  {
+   "id": "auto-21dacb877d6c",
+   "title": "Franţa, campioană europeană pentru a doua oară. Norvegia contestă bronzul Ungariei",
+   "title_ro": "Franţa, campioană europeană pentru a doua oară. Norvegia contestă bronzul Ungariei",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "europe",
+   "place": "France",
+   "place_ro": "Franța",
+   "publishedAt": "2026-12-20T18:51:35Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/sport/handbal/franta-campioana-europeana-pentru-a-doua-oara-norvegia-contesta-bronzul-ungariei-4088779"
+    }
+   ]
+  },
+  {
+   "id": "auto-21da950ee8fa",
+   "title": "Momentul în care un judecător american izbucnește în lacrimi, după ce eliberează un bărbat care a stat 19 ani în închisoare pe nedrept",
+   "title_ro": "Momentul în care un judecător american izbucnește în lacrimi, după ce eliberează un bărbat care a stat 19 ani în închisoare pe nedrept",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "world",
+   "region": "world",
+   "place": "World",
+   "place_ro": "Lume",
+   "publishedAt": "2026-12-20T18:43:01Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/sua/momentul-in-care-un-judecator-american-izbucneste-in-lacrimi-dupa-ce-elibereaza-un-barbat-care-a-stat-19-ani-in-inchisoare-pe-nedrept-4088777"
+    },
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/international/un-judecator-american-a-izbucnit-in-lacrimi-cand-a-eliberat-un-barbat-care-petrecuse-19-ani-in-inchisoare-pe-nedrept-video.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-8c34dcc23174",
+   "title": "Ceață densă pe șoselele din trei județe. Ce recomandări au polițiștii pentru șoferi",
+   "title_ro": "Ceață densă pe șoselele din trei județe. Ce recomandări au polițiștii pentru șoferi",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T18:42:05Z",
+   "sources": [
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/actualitate/ceata-densa-pe-soselele-din-trei-judete-ce-recomandari-au-politistii-pentru-soferi.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-b077e9e30ccf",
+   "title": "Donald Trump investește un miliard de dolari în „zidul inteligent” de la granița cu Mexicul. Turnurile cu IA stârnesc controverse",
+   "title_ro": "Donald Trump investește un miliard de dolari în „zidul inteligent” de la granița cu Mexicul. Turnurile cu IA stârnesc controverse",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "world",
+   "region": "world",
+   "place": "US",
+   "place_ro": "SUA",
+   "publishedAt": "2026-12-20T18:38:53Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/sua/donald-trump-investeste-un-miliard-de-dolari-in-zidul-inteligent-de-la-granita-cu-mexicul-turnurile-cu-ia-starnesc-controverse-4088761"
+    }
+   ]
+  },
+  {
+   "id": "auto-e714f07a7fae",
+   "title": "Putin acuză „amenințările hibride” ale serviciilor străine. „Dar Rusia dispune de un mare potențial”",
+   "title_ro": "Putin acuză „amenințările hibride” ale serviciilor străine. „Dar Rusia dispune de un mare potențial”",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "world",
+   "region": "europe",
+   "place": "Russia",
+   "place_ro": "Rusia",
+   "publishedAt": "2026-12-20T18:32:37Z",
+   "sources": [
+    {
+     "name": "HotNews",
+     "url": "https://hotnews.ro/putin-acuza-amenintarile-hibrideale-serviciilor-secrete-straine-dar-rusia-dispune-de-un-mare-potential-2438144"
+    }
+   ]
+  },
+  {
+   "id": "auto-1acef41c47f7",
+   "title": "„Cum s-a destrămat, în cele din urmă, imperiul abuzurilor lui Andrew Tate”: The New Yorker publică mărturii cutremurătoare ale victimelor fraților Tate, inclusiv ale minorelor din România pe care le considerau „sclave”",
+   "title_ro": "„Cum s-a destrămat, în cele din urmă, imperiul abuzurilor lui Andrew Tate”: The New Yorker publică mărturii cutremurătoare ale victimelor fraților Tate, inclusiv ale minorelor din România pe care le considerau „sclave”",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T18:30:25Z",
+   "sources": [
+    {
+     "name": "G4Media",
+     "url": "https://www.g4media.ro/cum-s-a-destramat-in-cele-din-urma-imperiul-abuzurilor-lui-andrew-tate-the-new-yorker-publica-marturii-cutremuratoare-ale-victimelor-fratilor-tate-inclusiv-ale-minorelor-din-romania-pe-care-le.html"
+    }
+   ]
+  },
   {
    "id": "auto-41d1565d0628",
    "title": "Astrologul Anca Dimancea, avertisment pentru perioada sărbătorilor: „Agresivitatea este problema în luna aceasta”. Cum să gestionăm tensiunile de la final de an (VIDEO)",
@@ -280,6 +1890,24 @@
    ]
   },
   {
+   "id": "auto-219d31c42839",
+   "title": "Proiect de lege: Închisoare pentru românii care distribuie imagini intime falsificate cu inteligența artificială",
+   "title_ro": "Proiect de lege: Închisoare pentru românii care distribuie imagini intime falsificate cu inteligența artificială",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "tech",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T18:15:06Z",
+   "sources": [
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/divers/proiect-de-lege-inchisoare-pentru-romanii-care-distribuie-imagini-intime-falsificate-cu-inteligenta-artificiala.html"
+    }
+   ]
+  },
+  {
    "id": "auto-2e108942e796",
    "title": "Sute de mașini electrice chinezești, cuprinse de flăcări în portul Gijon din Spania, în urma unei furtuni puternice. VIDEO",
    "title_ro": "Sute de mașini electrice chinezești, cuprinse de flăcări în portul Gijon din Spania, în urma unei furtuni puternice. VIDEO",
@@ -294,6 +1922,10 @@
     {
      "name": "Știrile ProTV",
      "url": "https://stirileprotv.ro/stiri/international/sute-de-masini-electrice-chinezesti-cuprinse-de-flacari-in-portul-gijon-din-spania-in-urma-unei-furtuni-puternice-video.html"
+    },
+    {
+     "name": "HotNews",
+     "url": "https://hotnews.ro/sute-de-masini-electrice-chinezesti-au-luat-foc-intr-un-port-din-spania-2438192"
     }
    ]
   },
@@ -370,6 +2002,10 @@
     {
      "name": "Libertatea",
      "url": "https://www.libertatea.ro/stiri/papa-leon-al-xiv-lea-a-salutat-delegatia-miscarii-olimpice-a-romaniei-in-piata-sfantul-petru-gjgy424"
+    },
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/sport/2026/12/20/video-papa-leon-a-salutat-delegatia-romaniei-amintind-de-festivalul-olimpic-al-tineretului-european---1624261"
     }
    ]
   },
@@ -522,6 +2158,14 @@
     {
      "name": "News.ro",
      "url": "https://www.news.ro/sport/baschet-masculin-kk-zadar-u-bt-cluj-scor-79-87-in-etapa-a-xii-a-din-liga-adriatica-1922405120202026121923072953"
+    },
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/sport-extern/2026/12/20/baschet-masculin-u-bt-cluj-napoca-a-castigat-la-zadar-in-aba-league--1624265"
+    },
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/sport/u-bt-cluj-napoca-victorie-in-croatia-in-liga-adriatica-de-baschet-campioana-romaniei-si-a-luat-revansa-in-fata-lui-zadar-23863540"
     }
    ]
   },
@@ -612,6 +2256,10 @@
     {
      "name": "Mediafax",
      "url": "https://www.mediafax.ro/externe/atac-antisemit-asupra-unui-magazin-cu-produse-israeliene-in-germania-ancheta-pentru-tentativa-de-omor-23863519"
+    },
+    {
+     "name": "G4Media",
+     "url": "https://www.g4media.ro/atac-antisemit-la-un-magazin-cu-produse-israeliene-in-germania-ministru-de-interne-va-conta-ca-oamenii-rationali-si-cumpatati-sa-aiba-castig-de-cauza-ca-autorii-sa-fie-identificati-si-ca-statul.html"
     }
    ]
   },
@@ -724,6 +2372,24 @@
     {
      "name": "Mediafax",
      "url": "https://www.mediafax.ro/externe/un-pilot-easyjet-a-demisionat-dupa-ce-a-fost-filmat-beat-inaintea-unui-zbor-din-egipt-catre-marea-britanie-23863516"
+    }
+   ]
+  },
+  {
+   "id": "auto-d7def66b645a",
+   "title": "Weekend cu prietenii 19.12.2026",
+   "title_ro": "Weekend cu prietenii 19.12.2026",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T17:32:10Z",
+   "sources": [
+    {
+     "name": "Radio Romania International",
+     "url": "https://www.rri.ro/emisiuni-on-demand/weekend-cu-prietenii-19-12-2026-id1096572.html"
     }
    ]
   },
@@ -1060,6 +2726,10 @@
     {
      "name": "Digi24",
      "url": "https://www.digi24.ro/stiri/externe/ue/marine-le-pen-isi-nuanteaza-pozitia-franta-va-continua-sa-livreze-arme-ucrainei-daca-va-deveni-presedinte-4088713"
+    },
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/international/marine-le-pen-promite-ca-franta-va-continua-sa-furnizeze-arme-ucrainei-daca-va-ajunge-presedinte-ce-spune-despre-finantare.html"
     }
    ]
   },
@@ -1118,6 +2788,10 @@
     {
      "name": "News.ro",
      "url": "https://www.news.ro/sport/superliga-meci-spectaculos-la-arad-uta-universitatea-cluj-2-3-1922405820522026121823072863"
+    },
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/sport/2026/12/20/video-fotbal-universitatea-cluj-a-invins-o-pe-uta-3-2-la-arad-in-superliga--1624260"
     }
    ]
   },
@@ -1424,6 +3098,10 @@
     {
      "name": "Digi24",
      "url": "https://www.digi24.ro/stiri/rusia-reclama-romania-la-onu-si-il-invoca-pe-nicusor-dan-moscova-sustine-ca-tara-noastra-nu-mai-poate-invoca-neutralitatea-4088663"
+    },
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/externe/rusia-reclama-romania-la-onu-si-il-nominalizeaza-pe-nicusor-dan-1764733.html"
     }
    ]
   },
@@ -1490,6 +3168,28 @@
     {
      "name": "Gândul",
      "url": "https://www.gandul.ro/international/senatul-sua-interzice-relatiile-intime-dintre-senatori-si-angajati-21095738"
+    },
+    {
+     "name": "Agerpres",
+     "url": "https://agerpres.ro/politic-extern/2026/12/20/senatul-sua-interzice-relatiile-sexuale-intre-senatori-si-angajati--1624257"
+    }
+   ]
+  },
+  {
+   "id": "auto-3b210b5536fc",
+   "title": "România, te iubesc! Emisiunea integrală din 20 decembrie 2026",
+   "title_ro": "România, te iubesc! Emisiunea integrală din 20 decembrie 2026",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-20T16:06:52Z",
+   "sources": [
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/romania-te-iubesc/romania-te-iubesc-emisiunea-integrala-din-20-decembrie-2026.html"
     }
    ]
   },
@@ -1724,6 +3424,10 @@
     {
      "name": "Digi24",
      "url": "https://www.digi24.ro/stiri/externe/mapamond/experiment-controversat-autorizat-in-sua-pacienti-cu-cancer-injectati-cu-o-substanta-folosita-ca-inalbitor-e-o-nebunie-4088619"
+    },
+    {
+     "name": "B1 TV",
+     "url": "https://www.b1tv.ro/externe/sua-experiment-controversat-autorizat-pe-bolnavi-de-cancer-1764736.html"
     }
    ]
   },
@@ -2446,6 +4150,10 @@
     {
      "name": "Mediafax",
      "url": "https://www.mediafax.ro/justitie/ministerul-justitiei-pregateste-reorganizarea-sistemului-penitenciar-si-monitorizarea-electronica-a-detinutilor-un-nou-pavilion-cu-100-de-locuri-inaugurat-la-bistrita-23863429"
+    },
+    {
+     "name": "Gândul",
+     "url": "https://www.gandul.ro/politica/schimbari-majore-in-penitenciare-detinutii-vor-fi-monitorizati-electronic-ministerul-justitiei-anunta-reorganizarea-intregului-sistem-21095732"
     }
    ]
   },
@@ -4710,6 +6418,10 @@
     {
      "name": "Mediafax",
      "url": "https://www.mediafax.ro/sport/arda-guler-deportivo-real-madrid-record-personal-turcii-23863383"
+    },
+    {
+     "name": "News.ro",
+     "url": "https://www.news.ro/sport/la-liga-real-madrid-s-a-impus-la-la-coruna-3-0-cu-deportivo-1922400121032026120023073583"
     }
    ]
   },
@@ -10604,6 +12316,28 @@
    ]
   },
   {
+   "id": "auto-81c15bf15035",
+   "title": "Senatul american va investiga modul în care Donald Trump a implicat Statele Unite în războiul cu Iranul",
+   "title_ro": "Senatul american va investiga modul în care Donald Trump a implicat Statele Unite în războiul cu Iranul",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "world",
+   "place": "US",
+   "place_ro": "SUA",
+   "publishedAt": "2026-12-19T17:36:29Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/senatul-american-va-investiga-modul-in-care-donald-trump-a-implicat-statele-unite-in-razboiul-cu-iranul-4087631"
+    },
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/international/senatul-sua-va-investiga-modul-in-care-trump-a-implicat-statele-unite-in-razboiul-cu-iranul.html"
+    }
+   ]
+  },
+  {
    "id": "auto-28b046c1233c",
    "title": "Baloane folosite pentru contrabandă s-au prăbușit peste un avion staționat pe aeroportul Kaunas din Lituania",
    "title_ro": "Baloane folosite pentru contrabandă s-au prăbușit peste un avion staționat pe aeroportul Kaunas din Lituania",
@@ -11266,6 +13000,10 @@
     {
      "name": "B1 TV",
      "url": "https://www.b1tv.ro/eveniment/inca-o-drona-a-fost-doborata-deasupra-marii-negre-1764425.html"
+    },
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/actualitate/un-nou-mesaj-ro-alert-in-judetul-tulcea-populatia-din-zonele-de-nord-si-de-est-avertizata-de-autoritati.html"
     }
    ]
   },
@@ -11418,6 +13156,24 @@
    ]
   },
   {
+   "id": "auto-c59e7e8f71c8",
+   "title": "Un avion Ryanair a fost lovit de un balon folosit pentru contrabandă cu țigări, pe un aeroport din Lituania",
+   "title_ro": "Un avion Ryanair a fost lovit de un balon folosit pentru contrabandă cu țigări, pe un aeroport din Lituania",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "world",
+   "region": "europe",
+   "place": "Lithuania",
+   "place_ro": "Lituania",
+   "publishedAt": "2026-12-19T16:15:50Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/mapamond/un-avion-ryanair-a-fost-lovit-de-un-balon-folosit-pentru-contrabanda-cu-tigari-pe-un-aeroport-din-lituania-4087849"
+    }
+   ]
+  },
+  {
    "id": "auto-6c38738c63a8",
    "title": "Presa maghiară: „A venit rândul românilor să se supere pe Putin”",
    "title_ro": "Presa maghiară: „A venit rândul românilor să se supere pe Putin”",
@@ -11562,1766 +13318,6 @@
     {
      "name": "G4Media",
      "url": "https://www.g4media.ro/targ-craciun-parcul-circului-bucuresti-program-copii-vacanta-iarna.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-6b6d33e9a0f5",
-   "title": "Nicușor Dan, reacție nervoasă la întrebarea unui jurnalist despre dronele din Marea Neagră: „Păi le-am doborât!”. Președintele se afla lângă Luca Niculescu, Marian Neacșu și alți oficiali",
-   "title_ro": "Nicușor Dan, reacție nervoasă la întrebarea unui jurnalist despre dronele din Marea Neagră: „Păi le-am doborât!”. Președintele se afla lângă Luca Niculescu, Marian Neacșu și alți oficiali",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:59:00Z",
-   "sources": [
-    {
-     "name": "Gândul",
-     "url": "https://www.gandul.ro/actualitate/nicusor-dan-reactie-drone-marea-neagra-21095157"
-    }
-   ]
-  },
-  {
-   "id": "auto-28eaf7ae5555",
-   "title": "O femeie diagnosticată cu cancer la sân dezvăluie ce simptom a observat prima dată. Ce semn să urmărești",
-   "title_ro": "O femeie diagnosticată cu cancer la sân dezvăluie ce simptom a observat prima dată. Ce semn să urmărești",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:54:24Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/stirile-zilei/o-femeie-diagnosticata-cu-cancer-la-san-dezvaluie-ce-simptom-a-observat-prima-data-ce-semn-sa-urmaresti-23863064"
-    }
-   ]
-  },
-  {
-   "id": "auto-1fc58470fc66",
-   "title": "UE condamnă ferm atacurile cu drone efectuate de ruși în apele teritoriale ale României",
-   "title_ro": "UE condamnă ferm atacurile cu drone efectuate de ruși în apele teritoriale ale României",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "europe",
-   "place": "EU",
-   "place_ro": "UE",
-   "publishedAt": "2026-12-19T15:53:03Z",
-   "sources": [
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/ue-condamna-ferm-atacurile-cu-drone-efectuate-de-rusi-in-apele-teritoriale-ale-romaniei-s0yr260"
-    },
-    {
-     "name": "News.ro",
-     "url": "https://www.news.ro/externe/presedintele-consiliului-european-condamna-atacurile-drone-rusesti-apele-teritoriale-romaniei-aceste-actiuni-nesabuite-reprezinta-amenintare-grava-adresa-securitatii-maritime-libertatii-navigatie-1922400919232026122223070824"
-    },
-    {
-     "name": "Gândul",
-     "url": "https://www.gandul.ro/international/liderii-ue-condamna-atacurile-cu-drone-asupra-navelor-comerciale-din-apele-teritoriale-ale-romaniei-21095188"
-    }
-   ]
-  },
-  {
-   "id": "auto-b22ae90a0add",
-   "title": "Taxa de intrare se dublează într-un oraș iubit de români",
-   "title_ro": "Taxa de intrare se dublează într-un oraș iubit de români",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "world",
-   "place": "World",
-   "place_ro": "Lume",
-   "publishedAt": "2026-12-19T15:51:28Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/externe/taxa-de-intrare-se-dubleaza-intr-un-oras-iubit-de-romani-23863073"
-    }
-   ]
-  },
-  {
-   "id": "auto-179ef1c7dbbd",
-   "title": "Datele pasagerilor companiilor aeriene, folosite pentru identificarea imigranților. Administrația Trump, acționată în instanță",
-   "title_ro": "Datele pasagerilor companiilor aeriene, folosite pentru identificarea imigranților. Administrația Trump, acționată în instanță",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "world",
-   "place": "US",
-   "place_ro": "SUA",
-   "publishedAt": "2026-12-19T15:49:49Z",
-   "sources": [
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/sua/datele-pasagerilor-companiilor-aeriene-folosite-pentru-identificarea-imigrantilor-administratia-trump-actionata-in-instanta-4087827"
-    }
-   ]
-  },
-  {
-   "id": "auto-c11dd31717fc",
-   "title": "Rușii care solicită vize Schengen trebuie să declare dacă au luptat în Ucraina. UE introduce noi restricții de călătorie",
-   "title_ro": "Rușii care solicită vize Schengen trebuie să declare dacă au luptat în Ucraina. UE introduce noi restricții de călătorie",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "europe",
-   "place": "Ukraine",
-   "place_ro": "Ucraina",
-   "publishedAt": "2026-12-19T15:49:19Z",
-   "sources": [
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/ue/rusii-care-solicita-vize-schengen-trebuie-sa-declare-daca-au-luptat-in-ucraina-ue-introduce-noi-restrictii-de-calatorie-4087837"
-    }
-   ]
-  },
-  {
-   "id": "auto-dded31ec8a46",
-   "title": "Doi şoferi au murit într-un accident produs pe DN2, în judeţul Buzău",
-   "title_ro": "Doi şoferi au murit într-un accident produs pe DN2, în judeţul Buzău",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:49:19Z",
-   "sources": [
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/actualitate/doi-soferi-au-murit-intr-un-accident-produs-pe-dn2-in-judetul-buzau-4087825"
-    },
-    {
-     "name": "HotNews",
-     "url": "https://hotnews.ro/doi-soferi-au-murit-intr-un-accident-produs-pe-un-drum-din-judetul-buzau-2437421"
-    }
-   ]
-  },
-  {
-   "id": "auto-33b13c02ab3e",
-   "title": "Mihai Tentea și George Iordache, în Top 6 la Cupa Mondială de bob de la Cortina",
-   "title_ro": "Mihai Tentea și George Iordache, în Top 6 la Cupa Mondială de bob de la Cortina",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "sport",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:47:39Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/sport/mihai-tentea-si-george-iordache-in-top-6-la-cupa-mondiala-de-bob-de-la-cortina-23863066"
-    }
-   ]
-  },
-  {
-   "id": "auto-9f55535b08cc",
-   "title": "Cinci ținte în apropierea Insulei Șerpilor. O dronă a fost doborâtă deasupra Mării Negre / Două noi ținte detectate",
-   "title_ro": "Cinci ținte în apropierea Insulei Șerpilor. O dronă a fost doborâtă deasupra Mării Negre / Două noi ținte detectate",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:46:22Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/social/cinci-tinte-in-apropierea-insulei-serpilor-o-drona-a-fost-doborata-deasupra-marii-negre-23862925"
-    }
-   ]
-  },
-  {
-   "id": "auto-8fb24b8e23cb",
-   "title": "AUR prezintă bilanțul dezastruos al guvernărilor PSD și PNL în infrastructura României! Contracte de miliarde, finanțări europene suspendate, promisiuni electorale încălcate și proiecte amânate până după 2030",
-   "title_ro": "AUR prezintă bilanțul dezastruos al guvernărilor PSD și PNL în infrastructura României! Contracte de miliarde, finanțări europene suspendate, promisiuni electorale încălcate și proiecte amânate până după 2030",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:40:27Z",
-   "sources": [
-    {
-     "name": "Gândul",
-     "url": "https://www.gandul.ro/comunicate-de-presa/comunicate-aur/comunicat-de-presa-aur-prezinta-bilantul-dezastruos-al-guvernarilor-psd-si-pnl-in-infrastructura-romaniei-contracte-de-miliarde-finantari-europene-suspendate-promisiuni-electorale-21095055"
-    }
-   ]
-  },
-  {
-   "id": "auto-5b880e7c2127",
-   "title": "Primă de Crăciun de 1.000 de euro pentru angajații unei ferme din Vaslui",
-   "title_ro": "Primă de Crăciun de 1.000 de euro pentru angajații unei ferme din Vaslui",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:40:22Z",
-   "sources": [
-    {
-     "name": "Gândul",
-     "url": "https://www.gandul.ro/fermieri/prima-craciun-1000-euro-ferma-vaslui-21095122"
-    }
-   ]
-  },
-  {
-   "id": "auto-632e5a62aa95",
-   "title": "Sfârşitul unei ere: Brandul românesc Seroussi, un nume cu istorie în moda locală, dispare după circa 40 de ani. Înainte de pandemie, grupul opera trei fabrici cu 800 de salariaţi şi 10 magazine",
-   "title_ro": "Sfârşitul unei ere: Brandul românesc Seroussi, un nume cu istorie în moda locală, dispare după circa 40 de ani. Înainte de pandemie, grupul opera trei fabrici cu 800 de salariaţi şi 10 magazine",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:40:00Z",
-   "sources": [
-    {
-     "name": "Ziarul Financiar",
-     "url": "https://www.zf.ro/companii/retail-agrobusiness/sfarsitul-unei-ere-brandul-romanesc-seroussi-un-nume-cu-istorie-in-moda-locala-dispare-dupa-circa-40-de-ani-inainte-de-pandemie-grupul-opera-trei-fabrici-cu-800-de-salariati-si-10-magazine-23308458"
-    }
-   ]
-  },
-  {
-   "id": "auto-6aad3716cd5e",
-   "title": "Angajații din asistența socială ies în stradă pe 22 decembrie. AUR avertizează că deficitul de personal ar putea ajunge la 50% din cauza măsurilor de austeritate adoptate de Guvernul Niculescu",
-   "title_ro": "Angajații din asistența socială ies în stradă pe 22 decembrie. AUR avertizează că deficitul de personal ar putea ajunge la 50% din cauza măsurilor de austeritate adoptate de Guvernul Niculescu",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:39:19Z",
-   "sources": [
-    {
-     "name": "Gândul",
-     "url": "https://www.gandul.ro/comunicate-de-presa/comunicate-aur/comunicat-de-presa-angajatii-din-asistenta-sociala-ies-in-strada-pe-22-decembrie-aur-avertizeaza-ca-deficitul-de-personal-ar-putea-ajunge-la-50-din-cauza-masurilor-de-austeritate-a-21095074"
-    }
-   ]
-  },
-  {
-   "id": "auto-dc16ee02e1c0",
-   "title": "O lebădă salvată de un șofer pe Splaiul Unirii a ajuns pe mâinile medicilor. Ce răni au descoperit specialiștii și când va fi eliberată",
-   "title_ro": "O lebădă salvată de un șofer pe Splaiul Unirii a ajuns pe mâinile medicilor. Ce răni au descoperit specialiștii și când va fi eliberată",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:38:38Z",
-   "sources": [
-    {
-     "name": "Gândul",
-     "url": "https://www.gandul.ro/actualitate/lebada-salvata-de-un-sofer-pe-splaiul-unirii-21095128"
-    }
-   ]
-  },
-  {
-   "id": "auto-1b92d91d6944",
-   "title": "Dune 3, anulat în China înainte de premieră. Scandalul ar fi pornit de la o paralelă făcută de creatoarea de costume cu Dalai Lama",
-   "title_ro": "Dune 3, anulat în China înainte de premieră. Scandalul ar fi pornit de la o paralelă făcută de creatoarea de costume cu Dalai Lama",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "world",
-   "place": "China",
-   "place_ro": "China",
-   "publishedAt": "2026-12-19T15:38:28Z",
-   "sources": [
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/entertainment/dune-3-anulat-in-china-inainte-de-premiera-scandalul-ar-fi-pornit-de-la-o-paralela-facuta-de-creatoarea-de-costume-cu-dalai-lama-qmdr949"
-    }
-   ]
-  },
-  {
-   "id": "auto-a540efa2662f",
-   "title": "Iordănescu a obținut prima victorie pe banca lui Watford: 3-2 cu Bolton Wanderers",
-   "title_ro": "Iordănescu a obținut prima victorie pe banca lui Watford: 3-2 cu Bolton Wanderers",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "sport",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:36:04Z",
-   "sources": [
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/stiri/sport/iordanescu-a-obtinul-prima-victorie-pe-banca-lui-watford-3-2-cu-bolton-wanderers.html"
-    },
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/sport/edi-iordanescu-sparge-gheata-la-watford-prima-victorie-in-anglia-dupa-un-meci-cu-cinci-goluri-23863050"
-    }
-   ]
-  },
-  {
-   "id": "auto-839c3d53781a",
-   "title": "Reacția unei turiste din Marea Britanie după ce a vizitat Târgul de Crăciun de la Braşov. Ce a făcut-o să plece dezamăgită",
-   "title_ro": "Reacția unei turiste din Marea Britanie după ce a vizitat Târgul de Crăciun de la Braşov. Ce a făcut-o să plece dezamăgită",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "europe",
-   "place": "UK",
-   "place_ro": "Marea Britanie",
-   "publishedAt": "2026-12-19T15:35:48Z",
-   "sources": [
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/stiri/travel/reactia-unei-turiste-din-marea-britanie-dupa-ce-a-vizitat-targul-de-craciun-de-la-brasov-ce-a-facut-o-sa-plece-dezamagita.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-899caf6719ae",
-   "title": "Un pește unic în lume, care trăiește doar în România, este „în pericol critic de dispariţie”. Măsuri cerute de un consilier prezidențial",
-   "title_ro": "Un pește unic în lume, care trăiește doar în România, este „în pericol critic de dispariţie”. Măsuri cerute de un consilier prezidențial",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:35:15Z",
-   "sources": [
-    {
-     "name": "HotNews",
-     "url": "https://hotnews.ro/un-peste-unic-in-lume-care-traieste-doar-in-romania-este-in-pericol-critic-de-disparitie-un-consilier-prezidential-s-a-dus-sa-il-vada-2437388"
-    }
-   ]
-  },
-  {
-   "id": "auto-eb0f236847b8",
-   "title": "Hacker american, dispariție misterioasă cu un avion închiriat. A fost găsit în Canada, dar el susține că e la Moscova",
-   "title_ro": "Hacker american, dispariție misterioasă cu un avion închiriat. A fost găsit în Canada, dar el susține că e la Moscova",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "tech",
-   "region": "europe",
-   "place": "Russia",
-   "place_ro": "Rusia",
-   "publishedAt": "2026-12-19T15:31:31Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/externe/hacker-american-disparitie-misterioasa-cu-un-avion-inchiriat-a-fost-gasit-in-canada-dar-el-sustine-ca-e-la-moscova-23863065"
-    }
-   ]
-  },
-  {
-   "id": "auto-4676a8d57451",
-   "title": "Putin laudă un blockbuster rusesc, finanțat de stat, care glorifică un război de cucerire al țarului Petru cel Mare",
-   "title_ro": "Putin laudă un blockbuster rusesc, finanțat de stat, care glorifică un război de cucerire al țarului Petru cel Mare",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "europe",
-   "place": "Russia",
-   "place_ro": "Rusia",
-   "publishedAt": "2026-12-19T15:30:05Z",
-   "sources": [
-    {
-     "name": "HotNews",
-     "url": "https://hotnews.ro/putin-lauda-un-blockbuster-rusesc-finantat-de-stat-care-glorifica-un-razboi-de-cucerire-al-tarului-petru-cel-mare-2437396"
-    }
-   ]
-  },
-  {
-   "id": "auto-9b4c69aca10d",
-   "title": "Franţa se pregăteşte pentru noi proteste. 70.000 de poliţişti mobilizaţi în toată ţara",
-   "title_ro": "Franţa se pregăteşte pentru noi proteste. 70.000 de poliţişti mobilizaţi în toată ţara",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "europe",
-   "place": "France",
-   "place_ro": "Franța",
-   "publishedAt": "2026-12-19T15:27:34Z",
-   "sources": [
-    {
-     "name": "Ziarul Financiar",
-     "url": "https://www.zf.ro/business-international/franta-se-pregateste-pentru-noi-proteste-70-000-de-politisti-mobilizati-in-toata-tara-23310950"
-    },
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/stirile-zilei/franta-se-pregateste-pentru-noi-proteste-70-000-de-politisti-mobilizati-in-toata-tara-23863043"
-    }
-   ]
-  },
-  {
-   "id": "auto-0fcb941be9aa",
-   "title": "Cât costă ținuta purtată de Theo Rose în finala „Vocea României” 2026. Iulia Albu a reacționat. „Per ansamblu, un mare plus”",
-   "title_ro": "Cât costă ținuta purtată de Theo Rose în finala „Vocea României” 2026. Iulia Albu a reacționat. „Per ansamblu, un mare plus”",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:23:04Z",
-   "sources": [
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/entertainment/cat-costa-tinuta-purtata-de-theo-rose-in-finala-vocea-romaniei-2026-72ytq20"
-    }
-   ]
-  },
-  {
-   "id": "auto-243ed497017f",
-   "title": "VIDEO Cum a fost „furat” și apoi salvat Crăciunul la Timișoara. Patinoarul, roata panoramică și mașinuțele au fost redeschise la două zile după controlul ANPC",
-   "title_ro": "VIDEO Cum a fost „furat” și apoi salvat Crăciunul la Timișoara. Patinoarul, roata panoramică și mașinuțele au fost redeschise la două zile după controlul ANPC",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:22:35Z",
-   "sources": [
-    {
-     "name": "G4Media",
-     "url": "https://www.g4media.ro/video-craciun-timisoara-atractii-redeschise-control-anpc-dominic-fritz.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-fd83935544ff",
-   "title": "Tinerii se tem că inteligența artificială le fură locurile de muncă. Studiile arată că îngrijorările lor sunt întemeiate",
-   "title_ro": "Tinerii se tem că inteligența artificială le fură locurile de muncă. Studiile arată că îngrijorările lor sunt întemeiate",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "tech",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:17:29Z",
-   "sources": [
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/tinerii-se-tem-ca-inteligenta-artificiala-le-fura-locurile-de-munca-studiile-arata-ca-ingrijorarile-lor-sunt-intemeiate-4087703"
-    }
-   ]
-  },
-  {
-   "id": "auto-355e2040adfd",
-   "title": "Andrei Vlad, Brain & Heart Healthcare Communications: Dacă până acum publicul se informa de la Dr. Google, acum apare Dr. ChatGPT",
-   "title_ro": "Andrei Vlad, Brain & Heart Healthcare Communications: Dacă până acum publicul se informa de la Dr. Google, acum apare Dr. ChatGPT",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "tech",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:15:00Z",
-   "sources": [
-    {
-     "name": "Ziarul Financiar",
-     "url": "https://www.zf.ro/opinii/andrei-vlad-brain-heart-healthcare-communications-daca-pana-acum-publicul-se-informa-de-la-dr-google-acum-apare-dr-chatgpt-23310880"
-    }
-   ]
-  },
-  {
-   "id": "auto-82a517389ddc",
-   "title": "Institutul de Studii Financiare (ISF) a publicat ghidul începătorului pentru investiţii la Bursă. Valentin Ionescu, preşedinte: Bursa nu e un loc în care să te îmbogăţeşti peste noapte, ci un loc în care ai nevoie de răbdare şi informaţii corecte",
-   "title_ro": "Institutul de Studii Financiare (ISF) a publicat ghidul începătorului pentru investiţii la Bursă. Valentin Ionescu, preşedinte: Bursa nu e un loc în care să te îmbogăţeşti peste noapte, ci un loc în care ai nevoie de răbdare şi informaţii corecte",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:14:17Z",
-   "sources": [
-    {
-     "name": "Ziarul Financiar",
-     "url": "https://www.zf.ro/burse-fonduri-mutuale/institutul-studii-financiare-isf-publicat-ghidul-incepatorului-investitii-bursa-valentin-ionescu-presedinte-bursa-e-loc-imbogatesti-peste-noapte-ci-loc-nevoie-rabdare-informatii-corecte-23310942"
-    }
-   ]
-  },
-  {
-   "id": "auto-deb8221f9a4f",
-   "title": "În 1221, în zona Felix - 1 Mai erau consemnate deja „apele care clocotesc”: povestea apelor geotermale din Oradea",
-   "title_ro": "În 1221, în zona Felix - 1 Mai erau consemnate deja „apele care clocotesc”: povestea apelor geotermale din Oradea",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:13:18Z",
-   "sources": [
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/in-1221-in-zona-felix-1-mai-erau-consemnate-deja-apele-care-clocotesc-povestea-apelor-geotermale-din-oradea-mt9c1b4"
-    }
-   ]
-  },
-  {
-   "id": "auto-465cb3d4ed44",
-   "title": "Mihai Covaliu, premiat după 10 ani la șefia COSR. Performanțele care i-au adus distincția",
-   "title_ro": "Mihai Covaliu, premiat după 10 ani la șefia COSR. Performanțele care i-au adus distincția",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "sport",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:08:30Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/sport/mihai-covaliu-premiat-dupa-10-ani-la-sefia-cosr-performantele-care-i-au-adus-distinctia-23863053"
-    },
-    {
-     "name": "Gândul",
-     "url": "https://www.gandul.ro/actualitate/10-ani-in-fruntea-cosr-mihai-covaliu-premiat-la-gala-mari-sportivi-prosport-2026-21095192"
-    }
-   ]
-  },
-  {
-   "id": "auto-54439072ab8a",
-   "title": "O româncă stabilită în SUA povestește primele cinci săptămâni de muncă într-o clinică de dializă: „Am descoperit o lume despre care nu se vorbește prea mult”",
-   "title_ro": "O româncă stabilită în SUA povestește primele cinci săptămâni de muncă într-o clinică de dializă: „Am descoperit o lume despre care nu se vorbește prea mult”",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "world",
-   "place": "US",
-   "place_ro": "SUA",
-   "publishedAt": "2026-12-19T15:04:34Z",
-   "sources": [
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/romanca-sua-experienta-clinica-dializa-cinci-saptamani-r551j4v"
-    }
-   ]
-  },
-  {
-   "id": "auto-d43172652e4a",
-   "title": "Incendiu la un spital militar din Volgograd: șapte soldați ruși au murit. Ce arată primele concluzii ale anchetei",
-   "title_ro": "Incendiu la un spital militar din Volgograd: șapte soldați ruși au murit. Ce arată primele concluzii ale anchetei",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T15:01:13Z",
-   "sources": [
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/incendiu-la-un-spital-militar-din-volgograd-sapte-soldati-rusi-au-murit-16thgb7"
-    }
-   ]
-  },
-  {
-   "id": "auto-df5bb2d0863e",
-   "title": "Ursula von der Leyen: „Securitatea Mării Negre este o chestiune de securitate pentru întreaga Uniune Europeană” / 70 de milioane de euro pentru operațiuni de căutare și salvare în largul coastelor României și Bulgariei",
-   "title_ro": "Ursula von der Leyen: „Securitatea Mării Negre este o chestiune de securitate pentru întreaga Uniune Europeană” / 70 de milioane de euro pentru operațiuni de căutare și salvare în largul coastelor României și Bulgariei",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:58:59Z",
-   "sources": [
-    {
-     "name": "G4Media",
-     "url": "https://www.g4media.ro/atacuri-rusesti-marea-neagra-romania-macron-von-der-leyen-germania.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-877cbdb60721",
-   "title": "Japonia intervine într-un moment critic pentru Ucraina: 3,5 miliarde de dolari pentru Kiev de la Tokyo",
-   "title_ro": "Japonia intervine într-un moment critic pentru Ucraina: 3,5 miliarde de dolari pentru Kiev de la Tokyo",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "europe",
-   "place": "Ukraine",
-   "place_ro": "Ucraina",
-   "publishedAt": "2026-12-19T14:57:24Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/externe/japonia-intervine-intr-un-moment-critic-pentru-ucraina-35-miliarde-de-dolari-pentru-kiev-de-la-tokyo-23863047"
-    }
-   ]
-  },
-  {
-   "id": "auto-591885e395be",
-   "title": "Rihanna, despre atacul armat cu ajutorul ChatGPT asupra casei din Los Angeles: „Sufletul mi s-a scurs din trup”",
-   "title_ro": "Rihanna, despre atacul armat cu ajutorul ChatGPT asupra casei din Los Angeles: „Sufletul mi s-a scurs din trup”",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:54:58Z",
-   "sources": [
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/rihanna-marturie-instanta-atac-armat-beverly-hills-suspecta-chatgpt-7twtqlt"
-    }
-   ]
-  },
-  {
-   "id": "auto-aaab00dd66a5",
-   "title": "Administrația Trump a fost dată în judecată pentru folosirea datelor pasagerilor în arestarea imigranților pe aeroporturi",
-   "title_ro": "Administrația Trump a fost dată în judecată pentru folosirea datelor pasagerilor în arestarea imigranților pe aeroporturi",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "world",
-   "place": "US",
-   "place_ro": "SUA",
-   "publishedAt": "2026-12-19T14:54:17Z",
-   "sources": [
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/stiri/international/administratia-trump-a-fost-data-in-judecata-pentru-folosirea-datelor-pasagerilor-in-arestarea-imigrantilor-pe-aeroporturi.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-68b279b4169f",
-   "title": "Citim mai puțin, gândim mai puțin. Ce se întâmplă cu mintea noastră când nu o mai antrenăm. Explicațiile prof. Dragoș Iliescu",
-   "title_ro": "Citim mai puțin, gândim mai puțin. Ce se întâmplă cu mintea noastră când nu o mai antrenăm. Explicațiile prof. Dragoș Iliescu",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "europe",
-   "place": "Russia",
-   "place_ro": "Rusia",
-   "publishedAt": "2026-12-19T14:53:00Z",
-   "sources": [
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/educatie/citim-mai-putin-gandim-mai-putin-ce-se-intampla-cu-mintea-noastra-cand-nu-o-mai-antrenam-explicatiile-prof-dragos-iliescu.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-f3f9412a0009",
-   "title": "România și-a aflat adversara din barajul pentru Mondialul de handbal din 2027. Cu cine se luptă tricolorele pentru calificare",
-   "title_ro": "România și-a aflat adversara din barajul pentru Mondialul de handbal din 2027. Cu cine se luptă tricolorele pentru calificare",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "sport",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:50:40Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/sport/romania-si-a-aflat-adversara-din-barajul-pentru-mondialul-de-handbal-din-2027-cu-cine-se-lupta-tricolorele-pentru-calificare-23863041"
-    },
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/sport/handbal/romania-si-a-aflat-adversara-din-barajul-pentru-cm-2027-de-handbal-feminin-4088027"
-    }
-   ]
-  },
-  {
-   "id": "auto-4ab476b2c956",
-   "title": "Meghan Markle, criticată după publicarea unei fotografii de Crăciun. Fanii o suspectează că a folosit inteligența artificială",
-   "title_ro": "Meghan Markle, criticată după publicarea unei fotografii de Crăciun. Fanii o suspectează că a folosit inteligența artificială",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "tech",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:49:08Z",
-   "sources": [
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/divers/meghan-markle-criticata-dupa-publicarea-unei-fotografii-de-craciun-fanii-o-suspecteaza-ca-a-folosit-inteligenta-artificiala.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-d668938b7092",
-   "title": "Dan Neculăescu: Sunt recunoscător pentru numeroasele mesaje de sprijin şi solidaritate pe care România le-a primit în ultimele ore",
-   "title_ro": "Dan Neculăescu: Sunt recunoscător pentru numeroasele mesaje de sprijin şi solidaritate pe care România le-a primit în ultimele ore",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:46:39Z",
-   "sources": [
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/dan-neculaescu-sunt-recunoscator-pentru-numeroasele-mesaje-de-sprijin-si-solidaritate-pe-care-romania-le-a-primit-in-ultimele-ore-4087775"
-    }
-   ]
-  },
-  {
-   "id": "auto-3ee4812eb2c7",
-   "title": "Trei români, acuzați de spargerea unor locuințe de lux din Marea Britanie. Bărbații ar fi furat bunuri de peste 11 milioane de lire sterline",
-   "title_ro": "Trei români, acuzați de spargerea unor locuințe de lux din Marea Britanie. Bărbații ar fi furat bunuri de peste 11 milioane de lire sterline",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "europe",
-   "place": "UK",
-   "place_ro": "Marea Britanie",
-   "publishedAt": "2026-12-19T14:45:38Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/stirile-zilei/trei-romani-acuzati-de-spargerea-unor-locuinte-de-lux-din-marea-britanie-barbatii-ar-fi-furat-bunuri-de-peste-11-milioane-de-lire-sterline-23863020"
-    },
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/stiri/international/trei-romani-acuzati-de-spargeri-sofisticate-de-peste-11-milioane-de-lire-sterline-in-locuinte-de-lux-din-marea-britanie.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-3d39f0fb5974",
-   "title": "Manevră inconștientă la o trecere la nivel cu calea ferată. Șofer din Cluj, amendat și lăsat fără permis",
-   "title_ro": "Manevră inconștientă la o trecere la nivel cu calea ferată. Șofer din Cluj, amendat și lăsat fără permis",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:45:07Z",
-   "sources": [
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/actualitate/manevra-inconstienta-la-o-trecere-la-nivel-cu-calea-ferata-sofer-din-cluj-amendat-si-lasat-fara-permis-4087717"
-    }
-   ]
-  },
-  {
-   "id": "auto-e8dfccf63e82",
-   "title": "Răspunsul NATO pentru Digi24, după atacurile asupra navelor comerciale din Marea Neagră: continuăm să sprijinim România",
-   "title_ro": "Răspunsul NATO pentru Digi24, după atacurile asupra navelor comerciale din Marea Neagră: continuăm să sprijinim România",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "world",
-   "place": "World",
-   "place_ro": "Lume",
-   "publishedAt": "2026-12-19T14:42:56Z",
-   "sources": [
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/ue/raspunsul-nato-pentru-digi24-dupa-atacurile-asupra-navelor-comerciale-din-marea-neagra-continuam-sa-sprijinim-romania-4087711"
-    },
-    {
-     "name": "HotNews",
-     "url": "https://hotnews.ro/un-vicepresedinte-al-pe-propune-o-misiune-ue-nato-la-marea-neagra-dupa-atacurile-cu-drone-asupra-navelor-comerciale-2438002"
-    },
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/stiri/politic/dan-neculaescu-dupa-atacurile-asupra-navelor-din-marea-neagra-sunt-recunoscator-pentru-sprijinul-primit-de-romania.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-71f5b3cae3b5",
-   "title": "Dan Neculăescu, mesaj după escaladarea tensiunilor din Marea Neagră: „Trebuie să fie o mare a oportunităților, nu a războiului”",
-   "title_ro": "Dan Neculăescu, mesaj după escaladarea tensiunilor din Marea Neagră: „Trebuie să fie o mare a oportunităților, nu a războiului”",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:36:34Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/aparare/dan-neculaescu-mesaj-dupa-escaladarea-tensiunilor-din-marea-neagra-trebuie-sa-fie-o-mare-a-oportunitatilor-nu-a-razboiului-23863036"
-    }
-   ]
-  },
-  {
-   "id": "auto-2c048eb9f8d0",
-   "title": "VIDEO Alexandru Rogobete: Secțiile ATI de la spitalele din București sunt ocupate peste 95%. Sunt pacienți care așteaptă în Urgență și 48 de ore transferul într-o secție de Terapie Intensivă",
-   "title_ro": "VIDEO Alexandru Rogobete: Secțiile ATI de la spitalele din București sunt ocupate peste 95%. Sunt pacienți care așteaptă în Urgență și 48 de ore transferul într-o secție de Terapie Intensivă",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "bucharest",
-   "place": "Bucharest",
-   "place_ro": "București",
-   "publishedAt": "2026-12-19T14:21:35Z",
-   "sources": [
-    {
-     "name": "G4Media",
-     "url": "https://www.g4media.ro/video-alexandru-rogobete-sectiile-ati-de-la-spitalele-din-bucuresti-sunt-ocupate-peste-95-sunt-pacienti-care-asteapta-in-urgenta-si-48-de-ore-transferul-intr-o-sectie-de-terapie-intensiva.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-bbc1ce078ffd",
-   "title": "„Europa sprijină cu fermitate România”. Țările UE condamnă atacurile rusești cu drone din Marea Neagră. Ce spun Macron și Von der Leyen",
-   "title_ro": "„Europa sprijină cu fermitate România”. Țările UE condamnă atacurile rusești cu drone din Marea Neagră. Ce spun Macron și Von der Leyen",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "europe",
-   "place": "France",
-   "place_ro": "Franța",
-   "publishedAt": "2026-12-19T14:20:05Z",
-   "sources": [
-    {
-     "name": "HotNews",
-     "url": "https://hotnews.ro/mesajul-ue-dupa-atacurile-rusesti-cu-drone-in-apele-teritoriale-ale-romaniei-o-amenintare-grava-2437335"
-    }
-   ]
-  },
-  {
-   "id": "auto-c2c578816b7b",
-   "title": "BREAKING UPDATE Piloții români de F-16 au mai doborât o dronă / Drona intrase în spațiul aerian al României / E din nou alarmă în nordul județului Tulcea",
-   "title_ro": "BREAKING UPDATE Piloții români de F-16 au mai doborât o dronă / Drona intrase în spațiul aerian al României / E din nou alarmă în nordul județului Tulcea",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:16:51Z",
-   "sources": [
-    {
-     "name": "G4Media",
-     "url": "https://www.g4media.ro/breaking-pilotii-romani-de-f-16-au-mai-doborat-o-drona.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-c33626481ee7",
-   "title": "Cum au reuşit Robert Popescu şi Tudor Guţă, de la startup-ul local AdTrip să transforme maşinile de ride-hailing într-un nou spaţiu digital media Digital Out of Home, aducând reclamele direct pe bancheta din spate a vehiculelor Uber şi Bolt din Bucureşti.",
-   "title_ro": "Cum au reuşit Robert Popescu şi Tudor Guţă, de la startup-ul local AdTrip să transforme maşinile de ride-hailing într-un nou spaţiu digital media Digital Out of Home, aducând reclamele direct pe bancheta din spate a vehiculelor Uber şi Bolt din Bucureşti.",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "bucharest",
-   "place": "Bucharest",
-   "place_ro": "București",
-   "publishedAt": "2026-12-19T14:15:00Z",
-   "sources": [
-    {
-     "name": "Ziarul Financiar",
-     "url": "https://www.zf.ro/business-hi-tech/au-reusit-robert-popescu-tudor-guta-startup-ul-local-adtrip-transforme-masinile-ride-hailing-intr-spatiu-digital-media-digital-out-of-home-aducand-reclamele-direct-bancheta-spate-vehiculelor-uber-23310879"
-    }
-   ]
-  },
-  {
-   "id": "auto-e2e6fdaad9d3",
-   "title": "UE condamnă atacurile cu drone atribuite Rusiei în Marea Neagră. Trei nave comerciale au fost lovite în apropiere de România",
-   "title_ro": "UE condamnă atacurile cu drone atribuite Rusiei în Marea Neagră. Trei nave comerciale au fost lovite în apropiere de România",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "europe",
-   "place": "EU",
-   "place_ro": "UE",
-   "publishedAt": "2026-12-19T14:14:27Z",
-   "sources": [
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/stiri/international/ue-condamna-atacurile-cu-drone-atribuite-rusiei-in-marea-neagra-trei-nave-comerciale-au-fost-lovite-in-apropiere-de-romania.html"
-    },
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s"
-    }
-   ]
-  },
-  {
-   "id": "auto-be63638befb6",
-   "title": "Ce se întâmplă dacă mănânci murături în exces",
-   "title_ro": "Ce se întâmplă dacă mănânci murături în exces",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:14:08Z",
-   "sources": [
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/lifestyle/ce-se-intampla-daca-mananci-muraturi-in-exces-hl2qd5q"
-    }
-   ]
-  },
-  {
-   "id": "auto-beca6f133549",
-   "title": "Ministrul de externe ucrainean: Atacurile împotriva navelor în apele românești demonstrează lipsa voinței Rusiei de a termina războiul",
-   "title_ro": "Ministrul de externe ucrainean: Atacurile împotriva navelor în apele românești demonstrează lipsa voinței Rusiei de a termina războiul",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "world",
-   "place": "World",
-   "place_ro": "Lume",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/romania-in-lume/2026/12/19/ministrul-de-externe-ucrainean-atacurile-impotriva-navelor-in-apele-romanesti-demonstreaza-lipsa-voi--1624096"
-    }
-   ]
-  },
-  {
-   "id": "auto-48c915672f95",
-   "title": "Rogobete va reglementa programul spitalelor de sărbători, astfel încât toate unitățile cu paturi ATI să primească pacienți",
-   "title_ro": "Rogobete va reglementa programul spitalelor de sărbători, astfel încât toate unitățile cu paturi ATI să primească pacienți",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/sanatate/2026/12/19/rogobete-va-reglementa-programul-spitalelor-de-sarbatori-astfel-incat-toate-unitatile-cu-paturi-ati---1624095"
-    },
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/paturi-ati-bucuresti-ocupate-peste-95-ordin-ministru-sanatate-sarbatori-yvcq7w0"
-    }
-   ]
-  },
-  {
-   "id": "auto-2afd2bc44d59",
-   "title": "Ministrul Sănătății: Secția ATI inaugurată la Spitalul Pantelimon este cea mai modernă din București",
-   "title_ro": "Ministrul Sănătății: Secția ATI inaugurată la Spitalul Pantelimon este cea mai modernă din București",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "bucharest",
-   "place": "Bucharest",
-   "place_ro": "București",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/sanatate/2026/12/19/ministrul-sanatatii-sectia-ati-inaugurata-la-spitalul-pantelimon-este-cea-mai-moderna-din-bucuresti--1624094"
-    },
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/sanatate/criza-de-locuri-la-ati-in-bucuresti-sectia-de-la-spitalul-pantelimon-se-redeschide-dupa-o-investitie-de-70-de-milioane-de-lei-23862951"
-    },
-    {
-     "name": "News.ro",
-     "url": "https://www.news.ro/social/ministrul-sanatatii-gradul-ocupare-sectiilor-ati-bucuresti-peste-95-locuri-spitalul-pantelimon-pacienti-stau-24-48-ore-upu-asteptand-fie-relocati-intr-sectie-ati-1922403719442026121523069964"
-    },
-    {
-     "name": "Gândul",
-     "url": "https://www.gandul.ro/actualitate/alexandru-rogobete-spitalul-pantelimon-sectie-ati-21095226"
-    }
-   ]
-  },
-  {
-   "id": "auto-8086cf4b2f50",
-   "title": "Ciclism: Tadej Pogacar vizează prima sa victorie în cursa Paris-Roubaix, în 2027",
-   "title_ro": "Ciclism: Tadej Pogacar vizează prima sa victorie în cursa Paris-Roubaix, în 2027",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "sport",
-   "region": "europe",
-   "place": "France",
-   "place_ro": "Franța",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/sport-extern/2026/12/19/ciclism-tadej-pogacar-vizeaza-prima-sa-victorie-in-cursa-paris-roubaix-in-2027--1624093"
-    }
-   ]
-  },
-  {
-   "id": "auto-6a3a7c2e5e59",
-   "title": "Niculescu: Zilele acestea ne amintesc cât de prețioasă e libertatea și cât de mult le datorăm celor ce au luptat pentru ea",
-   "title_ro": "Niculescu: Zilele acestea ne amintesc cât de prețioasă e libertatea și cât de mult le datorăm celor ce au luptat pentru ea",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/politic/2026/12/19/niculescu-zilele-acestea-ne-amintesc-cat-de-pretioasa-e-libertatea-si-cat-de-mult-le-datoram-celor-c--1624092"
-    },
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-zilele-acestea-ne-amintesc-cat-de-pretioasa-e-libertatea-si-cat-de-mult-le-datoram-celor-ce-au-luptat-pentru-ea-4087693"
-    },
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/stiri/actualitate/revolutia-din-decembrie-1989-premier-zilele-acestea-ne-amintesc-cat-de-pretioasa-este-libertatea-intalnire-cu-eroi.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-ffddce14f156",
-   "title": "Gaza: Hamas denunță un 'dispreț flagrant' al armistițiului după afirmațiile premierului israelian Eisenkot",
-   "title_ro": "Gaza: Hamas denunță un 'dispreț flagrant' al armistițiului după afirmațiile premierului israelian Eisenkot",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "world",
-   "place": "Israel",
-   "place_ro": "Israel",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/politic-extern/2026/12/19/gaza-hamas-denunta-un-dispret-flagrant-al-armistitiului-dupa-afirmatiile-premierului-israelian-eisen--1624091"
-    },
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/mapamond/tensiuni-in-gaza-dupa-ce-premierul-israelian-a-anuntat-ca-trupele-vor-ramane-in-teritoriu-hamas-acuza-un-dispret-flagrant-4087965"
-    }
-   ]
-  },
-  {
-   "id": "auto-06ce8aa51f5f",
-   "title": "Schi alpin C:upa Mondială - A doua coborâre masculină de la Val Gardena a fost anulată",
-   "title_ro": "Schi alpin C:upa Mondială - A doua coborâre masculină de la Val Gardena a fost anulată",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "sport",
-   "region": "world",
-   "place": "World",
-   "place_ro": "Lume",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/sport-extern/2026/12/19/schi-alpin-c-upa-mondiala---a-doua-coborare-masculina-de-la-val-gardena-a-fost-anulata--1624090"
-    }
-   ]
-  },
-  {
-   "id": "auto-675b8e50498a",
-   "title": "Ștefania Simion (Administrația Prezidențială) susține măsuri pentru salvarea aspretelui, o specie de pește unică în lume",
-   "title_ro": "Ștefania Simion (Administrația Prezidențială) susține măsuri pentru salvarea aspretelui, o specie de pește unică în lume",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/social/2026/12/19/stefania-simion-administratia-prezidentiala-sustine-masuri-pentru-salvarea-aspretelui-o-specie-de-pe--1624089"
-    },
-    {
-     "name": "G4Media",
-     "url": "https://www.g4media.ro/salvarea-aspretelui-administratia-prezidentiala-investigatii-valsan-vidraru-hidroelectrica.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-9ae36022617e",
-   "title": "Cancelarul Universității Cambridge se retrage din funcție în urma unor acuzații de 'abateri grave'",
-   "title_ro": "Cancelarul Universității Cambridge se retrage din funcție în urma unor acuzații de 'abateri grave'",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "world",
-   "place": "World",
-   "place_ro": "Lume",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/social-extern/2026/12/19/cancelarul-universitatii-cambridge-se-retrage-din-functie-in-urma-unor-acuzatii-de-abateri-grave--1624088"
-    }
-   ]
-  },
-  {
-   "id": "auto-a6c7fb09df0f",
-   "title": "Incendiu la o fabrică a grupului Safran: Patru persoane ușor rănite, incendiul este sub control",
-   "title_ro": "Incendiu la o fabrică a grupului Safran: Patru persoane ușor rănite, incendiul este sub control",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "world",
-   "place": "World",
-   "place_ro": "Lume",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/social-extern/2026/12/19/incendiu-la-o-fabrica-a-grupului-safran-patru-persoane-usor-ranite-incendiul-este-sub-control--1624085"
-    },
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/ue/incendiu-la-o-fabrica-de-armament-din-franta-patru-persoane-ranite-unitatea-industriala-producea-echipamente-inclusiv-pentru-ucraina-4087657"
-    },
-    {
-     "name": "HotNews",
-     "url": "https://hotnews.ro/incendiu-la-fabrica-unei-mari-firme-de-aparare-din-franta-patru-persoane-au-fost-ranite-nu-s-au-detectat-gaze-toxice-spun-autoritatile-2437180"
-    }
-   ]
-  },
-  {
-   "id": "auto-e6955aa8a82d",
-   "title": "Cinci cazuri de mpox au fost înregistrate în Germania, anunță OMS",
-   "title_ro": "Cinci cazuri de mpox au fost înregistrate în Germania, anunță OMS",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "europe",
-   "place": "Germany",
-   "place_ro": "Germania",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/social-extern/2026/12/19/cinci-cazuri-de-mpox-au-fost-inregistrate-in-germania-anunta-oms--1624084"
-    }
-   ]
-  },
-  {
-   "id": "auto-0d8fc83b11f8",
-   "title": "Proiect/ Victimele violenței domestice vor fi informate dacă agresorul are antecedente",
-   "title_ro": "Proiect/ Victimele violenței domestice vor fi informate dacă agresorul are antecedente",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/viata-parlamentara/2026/12/19/proiect-victimele-violentei-domestice-vor-fi-informate-daca-agresorul-are-antecedente--1624083"
-    },
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/stiri/social/proiect-victimele-violentei-domestice-vor-putea-afla-daca-agresorul-a-mai-fost-reclamat-pentru-violenta.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-5130536c4ef6",
-   "title": "Washingtonul deschide calea expulzării refugiaților somalezi fără reședință permanentă",
-   "title_ro": "Washingtonul deschide calea expulzării refugiaților somalezi fără reședință permanentă",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "world",
-   "place": "US",
-   "place_ro": "SUA",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/politic-extern/2026/12/19/washingtonul-deschide-calea-expulzarii-refugiatilor-somalezi-fara-resedinta-permanenta--1624080"
-    }
-   ]
-  },
-  {
-   "id": "auto-b29bc1ef6825",
-   "title": "VIDEO Nicușor Dan: Îi asigur pe români că înțelegem amenințările cu care ne confruntăm și facem tot ce ține de noi ca să îi protejăm",
-   "title_ro": "VIDEO Nicușor Dan: Îi asigur pe români că înțelegem amenințările cu care ne confruntăm și facem tot ce ține de noi ca să îi protejăm",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/politic/2026/12/19/video-nicusor-dan-ii-asigur-pe-romani-ca-intelegem-amenintarile-cu-care-ne-confruntam-si-facem-tot-c--1624071"
-    }
-   ]
-  },
-  {
-   "id": "auto-6ed74eb88ce5",
-   "title": "Cel puțin 11 morți și 12 dispăruți în urma ploilor din Ecuador asociate cu fenomenul El Nino",
-   "title_ro": "Cel puțin 11 morți și 12 dispăruți în urma ploilor din Ecuador asociate cu fenomenul El Nino",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "europe",
-   "place": "Russia",
-   "place_ro": "Rusia",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/planeta/2026/12/19/cel-putin-11-morti-si-12-disparuti-in-urma-ploilor-din-ecuador-asociate-cu-fenomenul-el-nino--1624066"
-    },
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/el-nino-face-dezastru-in-ecuador-oameni-morti-si-disparuti-din-cauza-ploilor-puternice-v39z6ep"
-    }
-   ]
-  },
-  {
-   "id": "auto-51b058b55943",
-   "title": "Merz se angajează să ia toate măsurile pentru siguranța târgurilor de Crăciun, la 10 ani după un atac terorist",
-   "title_ro": "Merz se angajează să ia toate măsurile pentru siguranța târgurilor de Crăciun, la 10 ani după un atac terorist",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "europe",
-   "place": "Germany",
-   "place_ro": "Germania",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/politic-extern/2026/12/19/merz-se-angajeaza-sa-ia-toate-masurile-pentru-siguranta-targurilor-de-craciun-la-10-ani-dupa-un-atac--1624079"
-    }
-   ]
-  },
-  {
-   "id": "auto-ef630d4af958",
-   "title": "Abrudean: Atacurile cu drone asupra navelor în apropiere de Sulina - un nou semnal că riscurile de securitate sunt în creștere",
-   "title_ro": "Abrudean: Atacurile cu drone asupra navelor în apropiere de Sulina - un nou semnal că riscurile de securitate sunt în creștere",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "Agerpres",
-     "url": "https://agerpres.ro/politic/2026/12/19/abrudean-atacurile-cu-drone-asupra-navelor-in-apropiere-de-sulina---un-nou-semnal-ca-riscurile-de-se--1624064"
-    }
-   ]
-  },
-  {
-   "id": "auto-9ad51a664972",
-   "title": "OMS anunță o premieră îngrijorătoare în Europa. O variantă a virusului care provoacă variola maimuței a înregistrat primul focar cu transmitere comunitară în afara Africii",
-   "title_ro": "OMS anunță o premieră îngrijorătoare în Europa. O variantă a virusului care provoacă variola maimuței a înregistrat primul focar cu transmitere comunitară în afara Africii",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "europe",
-   "place": "Europe",
-   "place_ro": "Europa",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/eveniment/primul-focar-de-mpox-din-clada-ia-transmis-local-in-europa-1764415.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-3e17aa369fbe",
-   "title": "Românii din Japonia, sfătuiți să identifice rutele de evacuare și să pregătească provizii. Ce s-ar putea întâmpla în următoarele șapte zile",
-   "title_ro": "Românii din Japonia, sfătuiți să identifice rutele de evacuare și să pregătească provizii. Ce s-ar putea întâmpla în următoarele șapte zile",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "world",
-   "place": "Japan",
-   "place_ro": "Japonia",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/eveniment/mae-atentionare-de-calatorie-pentru-japonia-risc-seismic-1764413.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-be155493b71c",
-   "title": "Luca Niculescu, mesaj la 37 de ani de la Revoluție. „Am trăit anii comunismului și știm ce înseamnă să nu poți vorbi liber”",
-   "title_ro": "Luca Niculescu, mesaj la 37 de ani de la Revoluție. „Am trăit anii comunismului și știm ce înseamnă să nu poți vorbi liber”",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/eveniment/luca-niculescu-mesaj-la-37-de-ani-de-la-revolutie-1764410.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-f2f3a54cadf3",
-   "title": "Gheorghe Piperea, avertisment pentru pensionari și bugetari. Ce drepturi susține că au fost blocate prin ordonanța-trenuleț",
-   "title_ro": "Gheorghe Piperea, avertisment pentru pensionari și bugetari. Ce drepturi susține că au fost blocate prin ordonanța-trenuleț",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/politica/gheorghe-piperea-avertisment-pentru-pensionari-si-bugetari-1764407.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-f9c9f4dd8e4e",
-   "title": "Fenomenul El Niño face ravagii în Ecuador. Bilanțul a ajuns la 74 de morți, iar autoritățile au decretat starea de urgență",
-   "title_ro": "Fenomenul El Niño face ravagii în Ecuador. Bilanțul a ajuns la 74 de morți, iar autoritățile au decretat starea de urgență",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/eveniment/fenomenul-el-nino-face-ravagii-in-ecuador-74-de-morti-1764405.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-f52b181adc48",
-   "title": "România ar putea modifica legislația după atacurile din Marea Neagră. Ce s-a discutat la ședința de securitate de la MAI",
-   "title_ro": "România ar putea modifica legislația după atacurile din Marea Neagră. Ce s-a discutat la ședința de securitate de la MAI",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/eveniment/schimbari-legislative-dupa-atacurile-din-marea-neagra-1764401.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-1a7c17906d71",
-   "title": "Cum funcționează „ceasul” din creierul nostru. O nouă descoperire pune sub semnul întrebării teoriile de până acum",
-   "title_ro": "Cum funcționează „ceasul” din creierul nostru. O nouă descoperire pune sub semnul întrebării teoriile de până acum",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/eveniment/cum-influenteaza-dopamina-perceptia-timpului-in-creier-1764399.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-9595d5b4a45e",
-   "title": "Cristi Chivu, declarații înaintea duelului cu Lazio. Ce spune despre echipa care îi amenință supremația în Italia",
-   "title_ro": "Cristi Chivu, declarații înaintea duelului cu Lazio. Ce spune despre echipa care îi amenință supremația în Italia",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "sport",
-   "region": "europe",
-   "place": "Italy",
-   "place_ro": "Italia",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/sport/cristi-chivu-a-numit-favorita-la-titlu-inainte-de-supercupa-1764395.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-aec621c19a79",
-   "title": "Hollywoodul, din nou în conflict cu Beijingul. De ce ar fi fost anulată premiera filmului „Dune 3” în China",
-   "title_ro": "Hollywoodul, din nou în conflict cu Beijingul. De ce ar fi fost anulată premiera filmului „Dune 3” în China",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "world",
-   "place": "China",
-   "place_ro": "China",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/monden/de-ce-a-fost-anulata-premiera-filmului-dune-3-in-china-1764392.html"
-    },
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/magazin/timp-liber/showbiz/china-a-anulat-premiera-filmului-dune-part-three-linie-rosie-incalcata-care-i-a-infuriat-pe-cenzorii-partidului-4087791"
-    }
-   ]
-  },
-  {
-   "id": "auto-35d5f66aaad8",
-   "title": "Mircea Abrudean cere întărirea capacității de reacție a instituțiilor românești. „Nu ne permitem să fim spectatori la schimbările de securitate din regiunea în care trăim”",
-   "title_ro": "Mircea Abrudean cere întărirea capacității de reacție a instituțiilor românești. „Nu ne permitem să fim spectatori la schimbările de securitate din regiunea în care trăim”",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/eveniment/mircea-abrudean-cere-intarirea-apararii-la-marea-neagra-1764381.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-291150c54398",
-   "title": "Un avion cu 293 de pasageri, redirecționat în timpul unei curse transatlantice. Ce s-a întâmplat la bord",
-   "title_ro": "Un avion cu 293 de pasageri, redirecționat în timpul unei curse transatlantice. Ce s-a întâmplat la bord",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "world",
-   "place": "World",
-   "place_ro": "Lume",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/externe/avion-cu-293-de-pasageri-redirectionat-dupa-o-alarma-1764379.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-02289396154f",
-   "title": "Rusia duce disputa din Marea Neagră la ONU. Acuzații grave la adresa Ucrainei, Uniunii Europene și Marii Britanii",
-   "title_ro": "Rusia duce disputa din Marea Neagră la ONU. Acuzații grave la adresa Ucrainei, Uniunii Europene și Marii Britanii",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "europe",
-   "place": "Russia",
-   "place_ro": "Rusia",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/externe/rusia-acuza-ucraina-la-onu-tensiuni-in-marea-neagra-1764370.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-c0668b32659d",
-   "title": "Ilie Bolojan face apel la unitate după atacurile din Marea Neagră. „Securitatea României și a cetățenilor săi este o prioritate națională”",
-   "title_ro": "Ilie Bolojan face apel la unitate după atacurile din Marea Neagră. „Securitatea României și a cetățenilor săi este o prioritate națională”",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/eveniment/ilie-bolojan-cere-masuri-ferme-dupa-atacurile-de-la-sulina-1764368.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-3e47ddc45fe8",
-   "title": "Probleme pentru șoferii care intră în București pe DN 1. Un accident cu patru mașini a blocat circulația la Otopeni",
-   "title_ro": "Probleme pentru șoferii care intră în București pe DN 1. Un accident cu patru mașini a blocat circulația la Otopeni",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "bucharest",
-   "place": "Bucharest",
-   "place_ro": "București",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/eveniment/accident-cu-patru-masini-pe-dn-1-trafic-blocat-la-otopeni-1764366.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-dd85d948cce2",
-   "title": "SUA ajută Israelul să își refacă arsenalul militar după anii de război cu Hamas și Hezbollah. Valoarea tranzacției se apropie de 7 miliarde de dolari",
-   "title_ro": "SUA ajută Israelul să își refacă arsenalul militar după anii de război cu Hamas și Hezbollah. Valoarea tranzacției se apropie de 7 miliarde de dolari",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "world",
-   "place": "US",
-   "place_ro": "SUA",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/externe/sua-aproba-o-noua-vanzare-de-arme-catre-israel-1764360.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-6f776cb9aa94",
-   "title": "Marius Șumudică se desparte pentru a doua oară de CFR Cluj. Cât a rezistat de această dată pe banca ardelenilor",
-   "title_ro": "Marius Șumudică se desparte pentru a doua oară de CFR Cluj. Cât a rezistat de această dată pe banca ardelenilor",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "sport",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/sport/marius-sumudica-se-desparte-din-nou-de-cfr-cluj-1764355.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-f0aad49c94ed",
-   "title": "Noi detalii după atacurile cu drone din apropierea coastelor României. Ce s-a întâmplat cu nava incendiată la doar 2,3 mile marine de Sulina",
-   "title_ro": "Noi detalii după atacurile cu drone din apropierea coastelor României. Ce s-a întâmplat cu nava incendiată la doar 2,3 mile marine de Sulina",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/eveniment/atacurile-cu-drone-de-la-sulina-ce-s-a-intamplat-cu-nava-1764349.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-f111083d6414",
-   "title": "Ce legătură există între consumul de cafea și apariția ridurilor. Cum poate influența cofeina producția de colagen",
-   "title_ro": "Ce legătură există între consumul de cafea și apariția ridurilor. Cum poate influența cofeina producția de colagen",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:13:10Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/eveniment/consumul-de-cafea-si-ridurile-ce-efect-are-asupra-pielii-1764334.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-054bcaa7e96f",
-   "title": "Criză de locuri la ATI în spitalele din București. Pacienții așteaptă chiar și 48 de ore pentru transfer",
-   "title_ro": "Criză de locuri la ATI în spitalele din București. Pacienții așteaptă chiar și 48 de ore pentru transfer",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "bucharest",
-   "place": "Bucharest",
-   "place_ro": "București",
-   "publishedAt": "2026-12-19T14:12:33Z",
-   "sources": [
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/stiri/actualitate/criza-de-locuri-la-ati-in-spitalele-din-bucuresti-pacientii-asteapta-chiar-si-48-de-ore-pentru-transfer.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-0783188b63f4",
-   "title": "INTERVIU. Ce nu înveți la școală despre epoca fanariotă în Țările Române. Un istoric povestește că boierii beau și câte 15 cafele pe zi și chiar și cel mai sărac rob avea lulea",
-   "title_ro": "INTERVIU. Ce nu înveți la școală despre epoca fanariotă în Țările Române. Un istoric povestește că boierii beau și câte 15 cafele pe zi și chiar și cel mai sărac rob avea lulea",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:10:48Z",
-   "sources": [
-    {
-     "name": "HotNews",
-     "url": "https://hotnews.ro/interviu-ce-nu-inveti-la-scoala-despre-epoca-fanariota-in-tarile-romane-un-istoric-povesteste-ca-boierii-beau-si-cate-15-cafele-pe-zi-si-chiar-si-cel-mai-sarac-rob-avea-lulea-2426458"
-    }
-   ]
-  },
-  {
-   "id": "auto-ca6f7d3cdf8a",
-   "title": "Cum arată una dintre cele mai moderne secții ATI din București. Investiție de zeci de milioane de lei",
-   "title_ro": "Cum arată una dintre cele mai moderne secții ATI din București. Investiție de zeci de milioane de lei",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "bucharest",
-   "place": "Bucharest",
-   "place_ro": "București",
-   "publishedAt": "2026-12-19T14:10:20Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/social/cum-arata-una-dintre-cele-mai-moderne-sectii-ati-din-bucuresti-investitie-de-zeci-de-milioane-de-lei-23863017"
-    }
-   ]
-  },
-  {
-   "id": "auto-3e6ca8a6bd89",
-   "title": "Dominic Fritz dă vina pe PSD, după ce inspectorii ANPC au sancționat a doua oară Târgul de Crăciun de la Timișoara: „Cum (n)-a furat Grinch Crăciunul”",
-   "title_ro": "Dominic Fritz dă vina pe PSD, după ce inspectorii ANPC au sancționat a doua oară Târgul de Crăciun de la Timișoara: „Cum (n)-a furat Grinch Crăciunul”",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:07:18Z",
-   "sources": [
-    {
-     "name": "Gândul",
-     "url": "https://www.gandul.ro/politica/dominic-fritz-da-vina-pe-psd-dupa-ce-inspectorii-anpc-au-sanctionat-a-doua-oara-targul-de-craciun-de-la-timisoara-cum-n-a-furat-grinch-craciunul-21095036"
-    }
-   ]
-  },
-  {
-   "id": "auto-60129bb3e0ff",
-   "title": "Președintele Consiliului European condamnă atacurile din Marea Neagră. Antonio Costa susține că dronele rusești sunt „o amenințare gravă la adresa securității maritime”",
-   "title_ro": "Președintele Consiliului European condamnă atacurile din Marea Neagră. Antonio Costa susține că dronele rusești sunt „o amenințare gravă la adresa securității maritime”",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:06:46Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/stirile-zilei/presedintele-consiliului-european-condamna-atacurile-din-marea-neagra-antonio-costa-sustine-ca-dronele-rusesti-sunt-o-amenintare-grava-la-adresa-securitatii-maritime-23863007"
-    },
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/reactia-ue-dupa-atacurile-rusesti-cu-drone-in-apele-teritoriale-ale-romaniei-o-amenintare-grava-la-adresa-securitatii-maritime-4087763"
-    },
-    {
-     "name": "G4Media",
-     "url": "https://www.g4media.ro/atacuri-rusesti-marea-neagra-romania-macron-antonio-costa-incetarea-focului.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-af6564b35c57",
-   "title": "Manifestații împotriva costului ridicat al vieții în Franța: 70.000 de polițiști și jandarmi mobilizați pentru evitarea violențelor",
-   "title_ro": "Manifestații împotriva costului ridicat al vieții în Franța: 70.000 de polițiști și jandarmi mobilizați pentru evitarea violențelor",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "europe",
-   "place": "France",
-   "place_ro": "Franța",
-   "publishedAt": "2026-12-19T14:06:06Z",
-   "sources": [
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/manifestatii-impotriva-costului-ridicat-al-vietii-in-franta-70-000-de-politisti-si-jandarmi-mobilizati-pentru-evitarea-violentelor-4087483"
-    }
-   ]
-  },
-  {
-   "id": "auto-69f68c4227a3",
-   "title": "Magazinele din Paris își acoperă vitrinele cu panouri de lemn, de frica protestatarilor. 70.000 de polițiști mobilizați",
-   "title_ro": "Magazinele din Paris își acoperă vitrinele cu panouri de lemn, de frica protestatarilor. 70.000 de polițiști mobilizați",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "europe",
-   "place": "France",
-   "place_ro": "Franța",
-   "publishedAt": "2026-12-19T14:04:08Z",
-   "sources": [
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/stiri/international/magazinele-din-paris-isi-acopera-vitrinele-cu-panouri-de-lemn-de-frica-protestatarilor-70-000-de-politisti-mobilizati.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-885d35ae6329",
-   "title": "Ce se întâmpla dacă nu îți plăteai datoriile în urmă cu 200 de ani? Puteai ajunge la închisoare chiar și pentru o datorie la brutar (P)",
-   "title_ro": "Ce se întâmpla dacă nu îți plăteai datoriile în urmă cu 200 de ani? Puteai ajunge la închisoare chiar și pentru o datorie la brutar (P)",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:04:01Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/publicitate/ce-se-intampla-daca-nu-iti-plateai-datoriile-in-urma-cu-200-de-ani-puteai-ajunge-la-inchisoare-chiar-si-pentru-o-datorie-la-brutar-p-23863012"
-    }
-   ]
-  },
-  {
-   "id": "auto-a480af6db266",
-   "title": "Casele prefabricate, o soluție pentru cei care nu vor să cheltuiască o avere pe o locuință. Cât costă una de 63 mp",
-   "title_ro": "Casele prefabricate, o soluție pentru cei care nu vor să cheltuiască o avere pe o locuință. Cât costă una de 63 mp",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-19T14:02:06Z",
-   "sources": [
-    {
-     "name": "Știrile ProTV",
-     "url": "https://stirileprotv.ro/divers/casele-prefabricate-o-solutie-pentru-cei-care-nu-vor-sa-cheltuiasca-o-avere-pe-o-locuinta-cat-costa-una-de-63-mp.html"
     }
    ]
   }
