@@ -1,6 +1,114 @@
 {
- "lastRun": "2026-12-19T22:10:51Z",
+ "lastRun": "2026-12-20T00:59:10Z",
  "stories": [
+  {
+   "id": "auto-3bb7debaa6ab",
+   "title": "Israelul, zguduit de noi proteste violente. Netanyahu, acuzat că împinge țara spre un război civil",
+   "title_ro": "Israelul, zguduit de noi proteste violente. Netanyahu, acuzat că împinge țara spre un război civil",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "world",
+   "place": "Israel",
+   "place_ro": "Israel",
+   "publishedAt": "2026-12-20T00:48:33Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/externe/israelul-zguduit-de-noi-proteste-violente-netanyahu-acuzat-ca-impinge-tara-spre-un-razboi-civil-23863207"
+    }
+   ]
+  },
+  {
+   "id": "auto-0707b27f8b59",
+   "title": "Atac rusesc cu drone asupra unei clădiri care găzduiește un centru cultural francez în Ucraina",
+   "title_ro": "Atac rusesc cu drone asupra unei clădiri care găzduiește un centru cultural francez în Ucraina",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "europe",
+   "place": "Ukraine",
+   "place_ro": "Ucraina",
+   "publishedAt": "2026-12-20T00:11:23Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/externe/atac-rusesc-cu-drone-asupra-unei-cladiri-care-gazduieste-un-centru-cultural-francez-in-ucraina-23863204"
+    }
+   ]
+  },
+  {
+   "id": "auto-456f3380bdca",
+   "title": "Fotbal internațional: Barcelona, de neoprit. Schimbare de lider în Bundesliga. Haaland scrie istorie în Anglia",
+   "title_ro": "Fotbal internațional: Barcelona, de neoprit. Schimbare de lider în Bundesliga. Haaland scrie istorie în Anglia",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "sport",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-19T23:49:43Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/sport/fotbal-international-barcelona-de-neoprit-schimbare-de-lider-in-bundesliga-haaland-scrie-istorie-in-anglia-23863198"
+    }
+   ]
+  },
+  {
+   "id": "auto-1cca086d29c0",
+   "title": "Elveția refuză să adere la Tratatul de interzicere a armelor nucleare. Argumentele guvernului elvețian",
+   "title_ro": "Elveția refuză să adere la Tratatul de interzicere a armelor nucleare. Argumentele guvernului elvețian",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "europe",
+   "place": "Switzerland",
+   "place_ro": "Elveția",
+   "publishedAt": "2026-12-19T23:07:12Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/externe/elvetia-refuza-sa-adere-la-tratatul-de-interzicere-a-armelor-nucleare-argumentele-guvernului-elvetian-23863196"
+    }
+   ]
+  },
+  {
+   "id": "auto-70356502c788",
+   "title": "SUA vor livra Israelului armament de șase miliarde de dolari. Nemulțumiri în Congres",
+   "title_ro": "SUA vor livra Israelului armament de șase miliarde de dolari. Nemulțumiri în Congres",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "world",
+   "region": "world",
+   "place": "US",
+   "place_ro": "SUA",
+   "publishedAt": "2026-12-19T22:27:24Z",
+   "sources": [
+    {
+     "name": "Mediafax",
+     "url": "https://www.mediafax.ro/externe/sua-vor-livra-israelului-armament-de-sase-miliarde-de-dolari-nemultumiri-in-congres-23863192"
+    }
+   ]
+  },
+  {
+   "id": "auto-970c9194145e",
+   "title": "„Privirea de cățeluș”, instinct sau truc învățat pentru a obține recompense? Cum apare expresia care îi cucerește pe oameni",
+   "title_ro": "„Privirea de cățeluș”, instinct sau truc învățat pentru a obține recompense? Cum apare expresia care îi cucerește pe oameni",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-19T22:12:58Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/magazin/stil-de-viata/animale/privirea-de-catelus-instinct-sau-truc-invatat-pentru-a-obtine-recompense-cum-apare-expresia-care-ii-cucereste-pe-oameni-4086765"
+    }
+   ]
+  },
   {
    "id": "auto-202bf99023e1",
    "title": "Handbal feminin: Cristina Neagu, inclusă în EHF Hall of Fame",
@@ -558,6 +666,10 @@
     {
      "name": "News.ro",
      "url": "https://www.news.ro/politic-extern/kaja-kallas-ultimele-atacuri-drone-rusesti-marea-neagra-constituie-dovada-suplimentara-moscova-nicio-intentie-pune-capat-razboiului-rusia-ataca-rutele-maritime-vitale-securitatea-alimentara-globala-1922402019062026122323070983"
+    },
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/externe/ue/kaja-kallas-dupa-atacurile-rusesti-asupra-navelor-din-marea-neagra-moscova-nu-are-nicio-intentie-de-a-pune-capat-razboiului-4088091"
     }
    ]
   },
@@ -684,6 +796,24 @@
     {
      "name": "Mediafax",
      "url": "https://www.mediafax.ro/stirile-zilei/cuba-va-deveni-iadul-pe-pamant-pentru-orice-invadator-presedintele-cubanez-avertisment-la-o-zi-dupa-amenintarile-lui-donald-trump-23863179"
+    }
+   ]
+  },
+  {
+   "id": "auto-fdb542515f3e",
+   "title": "Ministrul Agriculturii, Florin Barbu, a numit opt consilieri onorifici din rândul tinerilor fermieri",
+   "title_ro": "Ministrul Agriculturii, Florin Barbu, a numit opt consilieri onorifici din rândul tinerilor fermieri",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-19T20:54:13Z",
+   "sources": [
+    {
+     "name": "Gândul",
+     "url": "https://www.gandul.ro/politica/ministrul-agriculturii-florin-barbu-a-numit-opt-consilieri-onorifici-din-randul-fermierilor-tineri-21095287"
     }
    ]
   },
@@ -1490,6 +1620,24 @@
    ]
   },
   {
+   "id": "auto-cbe539499d97",
+   "title": "Bloomberg: Valerii Zalujnîi a demisionat din funcția de ambasador în UK pentru a se pregăti să candideze la președinția Ucrainei",
+   "title_ro": "Bloomberg: Valerii Zalujnîi a demisionat din funcția de ambasador în UK pentru a se pregăti să candideze la președinția Ucrainei",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "politics",
+   "region": "world",
+   "place": "World",
+   "place_ro": "Lume",
+   "publishedAt": "2026-12-19T18:13:04Z",
+   "sources": [
+    {
+     "name": "Gândul",
+     "url": "https://www.gandul.ro/international/valeri-zalujnii-a-demisionat-pentru-a-candida-la-presedintia-ucrainei-21095242"
+    }
+   ]
+  },
+  {
    "id": "auto-1110b860be9a",
    "title": "Ponta povestește cum Grindeanu i-ar fi propus să intre în Guvernul Luca Niculescu. Apoi totul a căzut: „Vă mulțumesc. La revedere!”",
    "title_ro": "Ponta povestește cum Grindeanu i-ar fi propus să intre în Guvernul Luca Niculescu. Apoi totul a căzut: „Vă mulțumesc. La revedere!”",
@@ -2144,6 +2292,10 @@
     {
      "name": "Știrile ProTV",
      "url": "https://stirileprotv.ro/stiri/actualitate/val-de-drone-rusesti-in-apele-romaniei-nave-civile-in-flacari-tinta-aeriana-doborata-de-pilotii-romani-in-spatiul-national.html"
+    },
+    {
+     "name": "Radio Romania International",
+     "url": "https://www.rri.ro/actualitate/stiri/drona-doborata-de-pilotii-romani-in-marea-neagra-id1096344.html"
     }
    ]
   },
@@ -4692,6 +4844,10 @@
     {
      "name": "Libertatea",
      "url": "https://www.libertatea.ro/stiri/peste-30-de-nave-au-fost-avariate-dupa-atacurile-cu-drone-din-marea-neagra-iar-50-de-marinari-au-murit-sau-sunt-disparuti-anunta-sindicatul-liber-al-navigatorilor-swwqqcr"
+    },
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/evenimente/peste-30-de-nave-avariate-dupa-atacurile-cu-drone-din-marea-neagra-intr-un-singur-an-sapte-incidente-in-apele-teritoriale-romanesti-4087633"
     }
    ]
   },
@@ -5354,6 +5510,24 @@
     {
      "name": "Gândul",
      "url": "https://www.gandul.ro/ai-aflat/scenariul-exploziv-al-lui-marius-tuca-vom-ajunge-la-alegeri-anticipate-mai-devreme-sau-mai-tarziu-21093212"
+    }
+   ]
+  },
+  {
+   "id": "auto-894e144a916b",
+   "title": "Securitatea la Marea Neagră, analizată la MAI. Au fost informaţi aliaţii din NATO şi partenerii din UE",
+   "title_ro": "Securitatea la Marea Neagră, analizată la MAI. Au fost informaţi aliaţii din NATO şi partenerii din UE",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "europe",
+   "place": "EU",
+   "place_ro": "UE",
+   "publishedAt": "2026-12-19T13:00:11Z",
+   "sources": [
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/actualitate/securitatea-la-marea-neagra-analizata-la-mai-au-fost-informa-i-alia-ii-din-nato-si-partenerii-din-ue.html"
     }
    ]
   },
@@ -6788,6 +6962,10 @@
     {
      "name": "B1 TV",
      "url": "https://www.b1tv.ro/eveniment/nicusor-dan-despre-atacurile-cu-drone-din-marea-neagra-1764372.html"
+    },
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/briefing-de-securitate-dupa-ce-trei-nave-comerciale-au-fost-atacate-in-marea-neagra-participa-si-nicusor-dan-4087383"
     }
    ]
   },
@@ -8550,6 +8728,10 @@
     {
      "name": "Libertatea",
      "url": "https://www.libertatea.ro/stiri/ordonanta-trenulet-2027-majorari-alocatii-pensii-salariu-minim-anunt-luca-niculescu-r11m89d"
+    },
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/politica/ordonanta-trenulet-aviz-negativ-de-la-consiliul-economic-si-social-guvernul-se-intruneste-in-sedinta-4085745"
     }
    ]
   },
@@ -11318,6 +11500,24 @@
    ]
   },
   {
+   "id": "auto-28427423b5b0",
+   "title": "A murit George Constantin Păunescu: omul de afaceri și tatăl lui Bobby Păunescu avea 88 de ani",
+   "title_ro": "A murit George Constantin Păunescu: omul de afaceri și tatăl lui Bobby Păunescu avea 88 de ani",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "economy",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-18T20:43:50Z",
+   "sources": [
+    {
+     "name": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/a-murit-george-constantin-paunescu-omul-de-afaceri-avea-88-de-ani-hzsfs0e"
+    }
+   ]
+  },
+  {
    "id": "auto-5420c74a7406",
    "title": "Kopic nu înțelege ce se întâmplă cu fostul său elev: „Speram că FCSB va rezolva situația”",
    "title_ro": "Kopic nu înțelege ce se întâmplă cu fostul său elev: „Speram că FCSB va rezolva situația”",
@@ -12228,6 +12428,32 @@
     {
      "name": "Știrile ProTV",
      "url": "https://stirileprotv.ro/stiri/financiar/guvernul-a-alocat-din-fondul-de-rezerva-1-miliard-de-lei-pentru-investitii-pe-ce-santiere-vor-continua-lucrarile.html"
+    }
+   ]
+  },
+  {
+   "id": "auto-edf4ed1f3e0b",
+   "title": "Incidente în lanț în Marea Neagră: Trei nave lovite de drone. Ce spun Arafat și Oprea despre intervenția României",
+   "title_ro": "Incidente în lanț în Marea Neagră: Trei nave lovite de drone. Ce spun Arafat și Oprea despre intervenția României",
+   "summary": "",
+   "summary_ro": "",
+   "topic": "security",
+   "region": "romania",
+   "place": "Romania",
+   "place_ro": "România",
+   "publishedAt": "2026-12-18T19:03:27Z",
+   "sources": [
+    {
+     "name": "Digi24",
+     "url": "https://www.digi24.ro/stiri/actualitate/noua-misiune-de-salvare-in-marea-neagra-dupa-ce-o-nava-a-lansat-un-apel-mayday-4086977"
+    },
+    {
+     "name": "Știrile ProTV",
+     "url": "https://stirileprotv.ro/stiri/actualitate/raed-arafat-trei-nave-comerciale-lovite-de-drone-in-marea-neagra-comandantul-uneia-dintre-ele-este-dat-disparut.html"
+    },
+    {
+     "name": "Libertatea",
+     "url": "https://www.libertatea.ro/stiri/interventie-in-apropiere-de-sulina-nava-flacari-comandantul-navei-este-dat-disparut-7revzbz"
     }
    ]
   },
@@ -13176,208 +13402,6 @@
     {
      "name": "B1 TV",
      "url": "https://www.b1tv.ro/eveniment/escrocheria-prin-care-un-roman-era-sa-ramana-fara-36-700-de-lei-1764108.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-4295463d30b5",
-   "title": "Oana Lis, în pragul disperării. Ce anunț a făcut despre Viorel: „Nu mai pot, îmi vine să plâng”",
-   "title_ro": "Oana Lis, în pragul disperării. Ce anunț a făcut despre Viorel: „Nu mai pot, îmi vine să plâng”",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-18T18:56:15Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/monden/oana-lis-in-pragul-disperarii-ce-se-intampla-cu-viorel-lis-1764105.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-2258ce2c1fac",
-   "title": "Armata israeliană rămâne în Gaza. Premierul Gadi Eisenkot exclude o retragere rapidă",
-   "title_ro": "Armata israeliană rămâne în Gaza. Premierul Gadi Eisenkot exclude o retragere rapidă",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "sport",
-   "region": "world",
-   "place": "Israel",
-   "place_ro": "Israel",
-   "publishedAt": "2026-12-18T18:56:15Z",
-   "sources": [
-    {
-     "name": "B1 TV",
-     "url": "https://www.b1tv.ro/externe/armata-israeliana-ramane-in-gaza-gadi-eisenkot-hamas-1764103.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-b880552e2e6a",
-   "title": "Alexandru Nazare anunță că majorarea alocațiilor va avea un impact bugetar de un miliard de lei. Ce spune ministrul Finanțelor despre indexările din 2027",
-   "title_ro": "Alexandru Nazare anunță că majorarea alocațiilor va avea un impact bugetar de un miliard de lei. Ce spune ministrul Finanțelor despre indexările din 2027",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-18T18:54:17Z",
-   "sources": [
-    {
-     "name": "Gândul",
-     "url": "https://www.gandul.ro/actualitate/alexandru-nazare-majorarea-alocatiilor-impact-bugetar-un-miliard-de-lei-21094678"
-    }
-   ]
-  },
-  {
-   "id": "auto-ca36c309a487",
-   "title": "Un pedagog născut în Sankt Petersburg descrie cum sunt îndoctrinați copiii ruși încă din grădiniță. „Va fi foarte, foarte greu să scoți aceste lucruri din conștiința lor”",
-   "title_ro": "Un pedagog născut în Sankt Petersburg descrie cum sunt îndoctrinați copiii ruși încă din grădiniță. „Va fi foarte, foarte greu să scoți aceste lucruri din conștiința lor”",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-18T18:53:09Z",
-   "sources": [
-    {
-     "name": "HotNews",
-     "url": "https://hotnews.ro/un-pedagog-nascut-in-sankt-petersburg-descrie-cum-sunt-indoctrinati-copiii-rusi-inca-din-gradinita-va-fi-foarte-foarte-greu-sa-scoti-aceste-lucruri-din-constiinta-lor-2433089"
-    }
-   ]
-  },
-  {
-   "id": "auto-c3c5981b1a28",
-   "title": "Nazare: Sumele câștigate de magistrați în instanță vor fi plătite eșalonat în 12 ani, în loc de 15",
-   "title_ro": "Nazare: Sumele câștigate de magistrați în instanță vor fi plătite eșalonat în 12 ani, în loc de 15",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-18T18:52:37Z",
-   "sources": [
-    {
-     "name": "Digi24",
-     "url": "https://www.digi24.ro/stiri/economie/nazare-sumele-castigate-de-magistrati-in-instanta-vor-fi-platite-esalonat-in-12-ani-in-loc-de-15-4087053"
-    }
-   ]
-  },
-  {
-   "id": "auto-ed9cb6fd8208",
-   "title": "Alertă de securitate la Berlin. Forțele speciale au intervenit de urgență lângă locuința Angelei Merkel, din cauza unui colet suspect. Ce conținea pachetul",
-   "title_ro": "Alertă de securitate la Berlin. Forțele speciale au intervenit de urgență lângă locuința Angelei Merkel, din cauza unui colet suspect. Ce conținea pachetul",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "world",
-   "region": "europe",
-   "place": "Germany",
-   "place_ro": "Germania",
-   "publishedAt": "2026-12-18T18:50:01Z",
-   "sources": [
-    {
-     "name": "Gândul",
-     "url": "https://www.gandul.ro/international/alerta-de-securitate-la-berlin-colet-suspect-angela-merkel-21094674"
-    },
-    {
-     "name": "Libertatea",
-     "url": "https://www.libertatea.ro/stiri/alerta-de-securitate-dupa-descoperirea-unui-pachet-in-apropierea-locuintei-fostului-cancelar-angela-merkel-m47s8rw"
-    }
-   ]
-  },
-  {
-   "id": "auto-66412c2de4fb",
-   "title": "„Sprint teribil” la Ministerul Finanțelor pentru pregătirea bugetului pe 2027. Alexandru Nazare anunță un impact net al măsurilor fiscal-bugetare de 8,8 miliarde de lei",
-   "title_ro": "„Sprint teribil” la Ministerul Finanțelor pentru pregătirea bugetului pe 2027. Alexandru Nazare anunță un impact net al măsurilor fiscal-bugetare de 8,8 miliarde de lei",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-18T18:49:57Z",
-   "sources": [
-    {
-     "name": "Mediafax",
-     "url": "https://www.mediafax.ro/economic/sprint-teribil-la-ministerul-finantelor-pentru-pregatirea-bugetului-pe-2027-alexandru-nazare-anunta-un-impact-net-al-masurilor-fiscal-bugetare-de-88-miliarde-de-lei-23862658"
-    }
-   ]
-  },
-  {
-   "id": "auto-21035d8e0870",
-   "title": "Ce ne enervează #69 – Domnu’ Nicu, vedeți că Pahonțu vă minte!",
-   "title_ro": "Ce ne enervează #69 – Domnu’ Nicu, vedeți că Pahonțu vă minte!",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-18T18:48:51Z",
-   "sources": [
-    {
-     "name": "Recorder",
-     "url": "https://recorder.ro/ce-ne-enerveaza-69-domnu-nicu-vedeti-ca-pahontu-va-minte/"
-    }
-   ]
-  },
-  {
-   "id": "auto-d53153dd50b5",
-   "title": "BREAKING | Guvernul a decis: plata restanțelor salariale ale magistraților se va face în două variante. Eșalonat timp de 12 ani sau în doar patru ani dar cu reducerea cuantumului la jumătate",
-   "title_ro": "BREAKING | Guvernul a decis: plata restanțelor salariale ale magistraților se va face în două variante. Eșalonat timp de 12 ani sau în doar patru ani dar cu reducerea cuantumului la jumătate",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "politics",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-18T18:44:48Z",
-   "sources": [
-    {
-     "name": "G4Media",
-     "url": "https://www.g4media.ro/breaking-guvernul-a-decis-plata-restantelor-salariale-ale-magistratilor-se-va-face-in-doua-variante-esalonat-timp-de-12-ani-sau-in-doar-patru-ani-dar-cu-reducerea-cuantumului-la-jumatate.html"
-    }
-   ]
-  },
-  {
-   "id": "auto-3fb9fd3d005b",
-   "title": "Raed Arafat: Una dintre navele lovite de dronă vineri seară nu a luat foc, echipajul nu necesită sprijin. Se intervine pentru acordarea asistenţei de urgenţă pentru cealaltă navă, al cărei echipaj nu a putut fi contactat",
-   "title_ro": "Raed Arafat: Una dintre navele lovite de dronă vineri seară nu a luat foc, echipajul nu necesită sprijin. Se intervine pentru acordarea asistenţei de urgenţă pentru cealaltă navă, al cărei echipaj nu a putut fi contactat",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "security",
-   "region": "romania",
-   "place": "Romania",
-   "place_ro": "România",
-   "publishedAt": "2026-12-18T18:44:46Z",
-   "sources": [
-    {
-     "name": "News.ro",
-     "url": "https://www.news.ro/social/raed-arafat-una-dintre-navele-lovite-drona-vineri-seara-luat-foc-echipajul-necesita-sprijin-intervine-acordarea-asistentei-urgenta-cealalta-nava-carei-echipaj-putut-contactat-1922404418462026122023067578"
-    }
-   ]
-  },
-  {
-   "id": "auto-4886419d8665",
-   "title": "Grup românesc de firme IT, vândut unei companii din Bulgaria",
-   "title_ro": "Grup românesc de firme IT, vândut unei companii din Bulgaria",
-   "summary": "",
-   "summary_ro": "",
-   "topic": "economy",
-   "region": "europe",
-   "place": "Bulgaria",
-   "place_ro": "Bulgaria",
-   "publishedAt": "2026-12-18T18:44:17Z",
-   "sources": [
-    {
-     "name": "HotNews",
-     "url": "https://hotnews.ro/grup-romanesc-de-firme-it-vandut-unei-companii-din-bulgaria-2436732"
     }
    ]
   }
